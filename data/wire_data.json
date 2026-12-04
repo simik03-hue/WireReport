@@ -1,90 +1,184 @@
 {
-  "generated_at": "2026-12-04T09:58:48.891894+00:00",
+  "generated_at": "2026-12-04T18:57:09.601228+00:00",
   "lead": {
-    "text": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-    "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+    "text": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "lean": "center",
     "topic": "world",
     "sourceNote": "UK public broadcaster.",
-    "time": "2026-12-04T09:35:40+00:00",
+    "time": "2026-12-04T18:54:42+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "text": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-04T09:32:06+00:00"
+      "time": "2026-12-04T18:54:37+00:00"
     },
     {
-      "text": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-      "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "text": "Potential government shutdown could derail holiday travel",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-04T09:29:37+00:00"
+      "time": "2026-12-04T18:51:36+00:00"
     },
     {
-      "text": "In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives",
-      "url": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
+      "text": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T09:23:42+00:00"
+      "time": "2026-12-04T18:47:35+00:00"
     }
   ],
   "col1": [
     {
-      "text": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "text": "Actress Jaime Pressly arrested for alleged DUI in Studio City - NBC Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnZpZVJpTktIc1R0dkpldmZzT09zal92a0hMZHFhMzVLUzhpeFRKXzZZb1I2UnF1ZGJ0NXppTlozSmxCRjdtWUNMWENlRVVnV2JidTZySG1vSThLb0dRal8wNXFOTUxISGNZenZuWEJVa1hVaW41THhRYlA0MV9aaElRYVlZRFBhengxNkRfLVJyTGpoMzg3ZjhVckJCUzZCS1BZS3QxMHFQZXloVkl5ZtIBuAFBVV95cUxPTkVNemJJUnFmcjFnZE4wTDZ4Rkw1a0VsU2pZMkZUUXBOQ3kzZGVBcTlQZjJtcXRKWTB6MWd1elFRQkRteWJqckhwVWxfV1hvNHg0RjFZTXM5elo3bDFkVlo0bVFkVHQwUmlSWkdpeEJLLVBITE95QVh0MUhwTUZpUk5rRENSbHNuX1VwMG9YcVBPQUVxSnZBcmNTUVNEaTl1VDJDckxHWG9hSGdJREZMT05ydDcwN0w3?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T08:12:26+00:00"
+      "time": "2026-12-04T18:30:20+00:00"
     },
     {
-      "text": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T08:04:01+00:00"
-    },
-    {
-      "text": "Ronny Chieng Cheers Jensen Huang for Repping the Culture",
-      "url": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
+      "text": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T06:56:47+00:00"
+      "time": "2026-12-04T18:16:26+00:00"
     },
     {
-      "text": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T05:02:09+00:00"
-    },
-    {
-      "text": "Thursday Night Football: Chiefs stymie Rams 17-10 - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnZsYTNLV2l5MkNVS3gzUFhQbnlJYk95a3ZnTkhXV3VBU1d0LVViTjVmT3J3Tkg2dnd4LVhMNmlLSkhTOUUwYl9BT1A5OXdBRWpkUTMzSTdfUTJMLWdPV1NGdzBCMlhaeXViSjhCdWlGdm5abzFxR3ZoaThSSTRKYXBJdnQwaHlRb213YTVGQ2h4ZWFHcW4tMzQtREdER0NEWkNoT0hqUnJmMno3?oc=5",
+      "text": "Judge allows Kennedy Center to close for two years for renovations - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXpnVlpLUmkzanMwSUItVUJoZFd1UTZ1X2pPdVF6RGZpRWtjTDQ2MkNrUnk3elZEb3pWc0xwM20tb3ZOeFhDZU9jNFppUmhhNmJwM1JQUXBWZGFHNC0zRGVQWFNoTlVsS1ZZZjd2R1l3XzYzTGJobHpOR1c5aHBZUWM4ejlVRUtsU2QyT1hjOW80TlBSOVNPWFNSOTE4SFhnaTdoYXZtNzZZd3g4cmc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T04:21:26+00:00"
+      "time": "2026-12-04T18:02:07+00:00"
+    },
+    {
+      "text": "New COVID-19 variant Perijove is spreading in US: What to know - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWE5EelBwMGhJaEQ5emFXMmVkRVh0emI5NmV5V3JDV1RiV1oyeUg1WlVWaVp0a3lpdnJ3MG5Ec29tLW1NODNFQk0wZ2VQRUZ0YThUT3N0TnV4V0lvcldpSGxmQWc1SzVCMW8wTE1fMmk0U1pTTVRTc1hMZm1KT1F6cWFFcVZSRi1iNnF1THlBUHdMcmfSAZgBQVVfeXFMTXBhWW1naE84d3JXZDdVTVhvV3BkcENzSWk0UFpTZTNySkNaTzBvZWxFOEVTU3M4QTJlYl9JblhRZ25qeFQxdEFqSTdEeTVOTWtqbjZ6ODFMQTNuSmliOVdTRGdnQnl4dUFMcHp1dzdHWlFsZ3NuazhlMmV6Y3BPS0VVNUlvWklyZXlUTlFVampWWm9ZM29nYnQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T17:46:00+00:00"
+    },
+    {
+      "text": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T17:26:04+00:00"
+    },
+    {
+      "text": "Crawford wants Jensen Huang before the whole Intel Committee - Politico",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWxzQTlJMUJ6MC13TGRDLTU1eW5BS18wWklMNWpQc05RR1ZORWtBTDRKel9pNWJtWjhIb21rV24taHJ3a0picGV5VlNXekV2a1JDMEFCcEpLRnZ0RWFzM2RPSVZfLUNHQUh6YXJ4RW1ubGp6Wktpbi0tMjV4NVRINkszd1VlRFBlaFg4Nkx6QmV3RGJ5LUc2cGxnX3d4YVN1czcwQjFDbw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T16:47:04+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T18:22:18+00:00"
+    },
+    {
+      "text": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T18:14:41+00:00"
+    },
+    {
+      "text": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T17:57:28+00:00"
+    },
+    {
+      "text": "FBI interviews former USAID officials about documents newly posted on agency website - NPR",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2V0MXVnZFI4R1JTNTRYM2VYYmJzVzBWdVo3cEphMGZrU2I4TmJ1ZlE5MXdLQ2trYm0wcS1US0tDd2MwWTBkN1Boc0QwUkNUTTluVGlYaFMyWldfcHVQZmY0T1JxZEktZTRPT01HX296Q29OOVRlclp2bEVLXzNOSUVMNWphU1k?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T17:42:40+00:00"
+    },
+    {
+      "text": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T17:15:03+00:00"
+    },
+    {
+      "text": "Trump says he could be involved in MLB lockout: ‘We’re going to have to let them fight’ - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpDMHZIOER3ZFNxOXo2dXl4Rk5DSkZTYXI2SFplcVJjR1NyMlM5NzdIYjJqYzdQRmdXVE9mUnF3c0l4V1NCSkxHTUpES0NaWjBCU3RUSUpMZnpSYk10S0l3QWJvZ2FCZ3JQNGI2Q0NIMVRzeFlQSnFZUUpVQ2plaUpJdkFzLWVPa1M5RmZFY1pJZmUx?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T16:24:18+00:00"
+    }
+  ],
+  "col3": [
+    {
+      "text": "What’s a Neocloud? The A.I. Bet You Didn’t Know You Were Making.",
+      "url": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T18:20:00+00:00"
+    },
+    {
+      "text": "Montgomery County, Texas shooting: 4 deputies, child injured in 'hostage' situation - FOX 26 Houston",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObG44ZURxVk8taUtOemJSX3gxRjg3TWZkY1JhQkV5ZzJiYjdNcGxDUF9yYS1RQUljRUdBOXdDcTFzVklaX3YzX1ZwQy12LTRXOGdpeFVoMkhiQXhJLWZQdDJPQ25seDFtNVZQbTBkMXJneXFMdnZ4bUxJXzU3cHp0cmg4SmVCYlFKQ2owX1pnZmZteWFaT2RlX3lsRTF5Zw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T18:03:05+00:00"
+    },
+    {
+      "text": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+      "url": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T17:51:52+00:00"
     },
     {
       "text": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
@@ -93,119 +187,25 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T03:47:35+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T08:08:17+00:00"
+      "time": "2026-12-04T17:29:55+00:00"
     },
     {
-      "text": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T07:18:00+00:00"
-    },
-    {
-      "text": "New COVID-19 variant found in Utah; officials urge vaccination - KSL News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbENoNk5URjNTUHJqRVBlTzA5cDJCUi1KYVRYc25ISjBBWmdjbWFjcU1CY3l4bHV3LTVxSjRNQk0yTi02M0YyWi1IbXhwOGdXLW1ZdUpXV3RobzdSeEFvYXU3UzNSMlpUVm5SR2wzT3JRb3BWWnF4aVlaOGVDWUlkb3F0S01CN0dodTJyajNzVEdaNllCQzB3UHRidkRzQkE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T05:06:00+00:00"
-    },
-    {
-      "text": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "text": "The Key Moment in Jensen Huang’s Senate Testimony",
+      "url": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T05:01:07+00:00"
+      "time": "2026-12-04T17:06:43+00:00"
     },
     {
-      "text": "CDC director says U.S. may need years to regain measles-elimination status - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFdTTlRjU2pMWlFDeDRPMmRQbFhOT3laZmlNN3lZcDlTc2xkaE9nT1ExT0cyWVRzekVtb3d2OWlrczc2bEZmUVdsVGsyU0xoVDk5QVBSQnlpMV9VdUZuVjV6U3NxM0Q1dWNIajlPMWFwS2FoaGVtZHpFLUdZS2tvbFhjeThvS254cnNQQURFTTE4RXZ3NFBjRmZ0TDNSRF8zNUNuUFFkejdKSHlsUmRKcTBR?oc=5",
+      "text": "A Second Child in New York Dies After Contracting Measles - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T04:01:22+00:00"
-    },
-    {
-      "text": "Canadian streamer detained by ICE days after ‘little ride down’ L.A. River during storm - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2RJamQyZjA5Tm55MkktaFNOQ2dCRjQ4QVp0dGpMaXlKd1UxNk50dVk1TlRZZVp2ejlMYjBORVZtcVd4Y3dDZ0pQcVU3VnRBTjNlZEpaMFZfZ1pWTkJrRWhHclFxdU1YU09QQWJuLWp5UkJjT19ocWowTUt2ZGdSYkJlTTFMQmVjUm5WTHEwclNfOF94ZnpJRFA5ZnJXbUFHUXEwZGtrQ3NZNWMwR3dMWjZtUnVxbzd6UHNzSENLTXZrbTBfNVY5MEFfWFVxc0tZ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T03:47:23+00:00"
-    }
-  ],
-  "col3": [
-    {
-      "text": "California attorney general says he will no longer defend the death penalty - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxuWXNXVXFCRzgzeUFJcWdHY3E3SEkwTEo3bUxkSFpOM2dPQlM1Zl9rUWdqVF9GdmZIVVMyYldnd0lRQ1VNLS1tQ202ZmxfSkVscEVSOGJHcmxHdWVzdlJ3bEhUcWxNMFE1MzJYRjFiSGZaRk1rUjdtNlJ5b2U1cUJyMzVySUdpTTFjcEJERWk1Qk9Gc1ZjcU1RekRlLVktZHpmeG9SeUdMMks4SllqT0dsYjVueURiVXVaZkxhWk9HUQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T08:05:22+00:00"
-    },
-    {
-      "text": "Musk Calls Huang Senate Hearing ‘Fake’—As Handful Of Tech Figures Defend Nvidia CEO - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYmhON2JkcHZtWlJEYUdPRlNjMGpXcURiZnk2eGltNVpBZ1hCZVdxckJJT0ZwdWN6TkIyZzhWQWx0VFpqVHlMaE00Wm8tX0FhRjBZaVQyWUxyTEZkSEkyVllnWlpWVUNwNGZLZUUyd3VQcmdlRlQzVk1jVzJSVmdCcTF0aFNRZ3JtZ20zVS1KUDN1b1ZmQm9Wdk1XVVowQlliWWNBMUdmTFVBdnRtZmNQSFdIOHRUMmFyZk1mZUtSSHRFVk55bmtaUDhDOVRsTnItNDV6TWp0MzdnQllzbWNUcA?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T06:57:39+00:00"
-    },
-    {
-      "text": "Illinois Senate, House approve Chicago Bears stadium authority bill to send to Governor JB Pritzker - ABC7 Chicago",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTlZIUEdjNWJUbFgtdXVBek0xcEdra292WkxWZkN4dUJyWXZuaXhZOFpSakFBWV9GTFM2N0VkMERPZVdabFBOUkxrNk15aC0zeWlDT0lDZzRuQk0taTZCa083YmFZS1UxdGRVcVV0YlR3eHpuNzlwYndQbEtFQWVhellOYWRGVWZtZUtSR1RoNG5IOVY3MGhEMlJlTzBDdWhZcGVETUhlakJTV2JLaHdaQ0RGZi1Cc3gtS3c4OWYwTnRXblNiSEHSAcsBQVVfeXFMTlZ0UllfcUI1Vkp2clYtYWpval8zSXlhRmdSSlY4R3J2b21TdE11dnBLZ2xZRXItcUhEQ0hLb1NvVDJQVG4tck5ZNDBSSHZaRlpIWFY1QUkyUy1UR3pJdGV1WnVVZkdNdmxOYTUxNUhUSXlIREdlYzFNQVB0U2NvcXJyREI1Mzh6SUI4bnh2OUlNS0gySUs0SExucHZQNkdrVXg5T0s4S2hHcFZ4bEZIZ2tTcDB0c0paZnJmUkIzc1hKUjNuZUllT1VuaWM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T05:05:20+00:00"
-    },
-    {
-      "text": "Moscow warns of reciprocal action unless US frees Russian reporter - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTElfRkVJT0g3Y1BuaUNDU3MxSlEtcUg4ZGdVM3NVMnlUTTZyQXd6dTA2emNhQXJvQ2Jna3VVTW5EdFpOTlFhMmRuVFMxYUwwQ2NUQTBjSlhBVVFUOVNqQlNYUzhnYXdnQzI5Q3VkeHBCZVhmUFFXQnN4Y2J6ck9NSFdYeEQ4amkwcmpyamJYYU5MUkV4R3RXeU9VX1NWRmlnS0dkUTRnRk5VLWhRNlHSAbMBQVVfeXFMT21xNVJVZjBzUGhLRnJoV243ZVFrV3hCNkplUndQaEtLdHk4NXQtUmRqX2FnSld3R000WF9MdkVjZmNTRmVqSE9iYjZSdHJBb1RpN19leFFFd0pHYmppbjR0RV8yUXIwa2k2czdHZnlCSllqTGs3cFRkaUJMVW1CNzNXOWcxUDRnZG9heENqTk1rXzNleGlDRTYzVHpqalczYUw0bHNScWtpbHlmRmJrRWtDd3c?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T04:28:09+00:00"
-    },
-    {
-      "text": "Princeton student ordered released from ICE custody - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc1VxV3lreEN4M2djQjl1UXhReXVnTUFYM0lKM1FUVE9tZnBNV2pXT1JfanBjNW12cVFSd3hUejFKLUc2NzJWYmo5cGhfbDNzWFpSd011NkptV0ZLTjZ5YUF4REFVUFVDSjdHdDRjZE9SSkZWSE1Oa183TE1FU1pKUF93eUZFV0tHenhxcDl0UGtJcktD?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T03:52:00+00:00"
-    },
-    {
-      "text": "Taylor Swift beams as she and A-list pal Dakota Johnson cheer on Travis Kelce at Chiefs vs. Rams game - Page Six",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlpzUzhaZGN4NVk0TVFDV01CbHFMdUNIRXllNUJ6TC00Q0phNF9ERk8zWWhTTGh5N3JCcldlWGhtT0dOUHV2ZzRuMFloaHloWVZwbUZhMnJJMVEtV2Y4eldOYTQ5UmdtNGxQcFNJWjYyN25ScVhFajROMWx6UjRTeEw4Y2tYRjE4QWFac2d4OXN4aDNYZ1JXUVJlYTVyV00tYXlTOUYyNmJBR2hBTVNiX240dEdLc0tkcTNCM2VTV2lSNzktNUhrcUQ5eW1kbWRhREt6WTZYQ1BWaUxQcDRJ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T02:20:00+00:00"
+      "time": "2026-12-04T16:23:25+00:00"
     }
   ]
 }
