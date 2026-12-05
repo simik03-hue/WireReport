@@ -1,34 +1,166 @@
 {
-  "generated_at": "2026-12-04T18:57:09.601228+00:00",
+  "generated_at": "2026-12-05T01:42:33.086558+00:00",
   "lead": {
-    "text": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "text": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+    "source": "CNBC",
     "lean": "center",
-    "topic": "world",
-    "sourceNote": "UK public broadcaster.",
-    "time": "2026-12-04T18:54:42+00:00",
+    "topic": "business",
+    "sourceNote": "Markets and business news.",
+    "time": "2026-12-05T01:38:39+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "source": "CNBC",
-      "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-04T18:54:37+00:00"
+      "text": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T01:37:26+00:00"
     },
     {
-      "text": "Potential government shutdown could derail holiday travel",
-      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "source": "CNBC",
+      "text": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T01:35:26+00:00"
+    },
+    {
+      "text": "Second US judge blocks Trump's plan to build giant arch",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-04T18:51:36+00:00"
+      "topic": "world",
+      "sourceNote": "UK public broadcaster.",
+      "time": "2026-12-05T01:32:05+00:00"
+    }
+  ],
+  "col1": [
+    {
+      "text": "ICE Agent Shoots a Man in San Antonio, the Police Say",
+      "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T01:27:23+00:00"
+    },
+    {
+      "text": "Arrests made in Minneapolis shooting that killed off-duty Elko New Market police chief - 5 EYEWITNESS NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzlUYTBmVTFFWldlZnU5eFhNaERkYjlWbFcxcDFuMExvd2JmeEFjT2IycVFScXJXNkNDWG5CNU4xd0lrZjlxbGgtVG1MOXhoVV9DV3dLdzVvSU9oYlNHSkI4VHJDaklwWk51NnhSeHowUG13VzBseVZfdkp3aVN2Qkt1QUVVaHlaRUtkSE5nSnNiNV8waFNyMGhPZy12czdIc2xBbTVHRjdtelFNeDVmbXdSMkVweU55OF9RN0R0WHdZX0k1V25EcTZ3?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-05T00:52:48+00:00"
+    },
+    {
+      "text": "Gaia Telescope May Have Found the Debated Planet Proxima c - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6dXQ5UlJpWHhHYVFPcnZRQm9OQXljLXpYbFJwbTQ4VFRPME1pVHVVWVhKS0RPV0ppMzkxMVJLVWJTeGtyZEhXelZNRE5nUGhRT1lTOWFkS1JzQzFMRmFQRUVyQ1FVNlp4TGRLYTU1YmlOMUtqNEE?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-05T00:29:40+00:00"
+    },
+    {
+      "text": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T23:56:41+00:00"
+    },
+    {
+      "text": "Second child in New York State dies from measles outbreak - WSTM",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T23:11:23+00:00"
+    },
+    {
+      "text": "Ranking the 10 college football conference championship games - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcklzY2diZk9xMkdaSlR6NFgzcTlCQlcxZHZYajBJQmxteE56Z2JRQXFBLVEwRTRGbVc0Y0ZxeXl6SXlBc1NoaXRNc25nUHZ0QXFmc01oY3VmWDRrcFliSTNjQ09qSWtHZ0duVWJnWFpteXhvWkdaRkE1MU5VaUhNYUVHZFlidHpBYjQtUjh6eDItcGxGZUVUMjl5SFloNk9sd096Z1QxRUI5UQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T22:18:30+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T01:25:14+00:00"
+    },
+    {
+      "text": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T00:49:20+00:00"
+    },
+    {
+      "text": "US F-16 fighter jet crashes near strait of Hormuz, US official says - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZOdXQwUmRYN21WZy10bG5rOFhhU3Y3aXZfX1FTUHRFcm83WUpVc1oxSzEwWmgyemxhVjFCZGtvUGw0WFd5ZGxvNjBfNjlMT0NuTzBJdjhJbXBjbzRUMmExNmE5QnVMSk11RklpSUx4WWs1ZzVBbkVmbnM4NjBPYUY3eUJoSjFQSlVjT09Ed1NoMUI3?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-05T00:23:00+00:00"
+    },
+    {
+      "text": "Looming Execution of Fort Hood Shooter Reverberates in U.S.S. Cole Terror Trial",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-04T23:40:13+00:00"
+    },
+    {
+      "text": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T22:52:16+00:00"
+    },
+    {
+      "text": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says - ABC7 New York",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlNUSVd1Y25uSF9RTzQ2OXFIQWtDMzlxWnRlNEpaM2ZTOWhmbWc5di1TdnIzWGdldUMtTVVaTkJ3X2VCaHBZR2t0S1hlSmZLdG9ocTJrajBwa3M1ejBlN2VJWXlNTERyalJ4bHJoeFFNTm8zU3JtSW9STkdIUUNEM3o0NGh0SmN6bzREY2ViY2YtV3pnNEU5ZURiSXdXZGNhdVVzWGZB?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-04T22:18:03+00:00"
+    }
+  ],
+  "col3": [
+    {
+      "text": "Ericka Lomick Barred From Texas House Over Felony Conviction",
+      "url": "https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-05T01:24:56+00:00"
     },
     {
       "text": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
@@ -37,175 +169,43 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T18:47:35+00:00"
-    }
-  ],
-  "col1": [
+      "time": "2026-12-05T00:39:36+00:00"
+    },
     {
-      "text": "Actress Jaime Pressly arrested for alleged DUI in Studio City - NBC Los Angeles",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbnZpZVJpTktIc1R0dkpldmZzT09zal92a0hMZHFhMzVLUzhpeFRKXzZZb1I2UnF1ZGJ0NXppTlozSmxCRjdtWUNMWENlRVVnV2JidTZySG1vSThLb0dRal8wNXFOTUxISGNZenZuWEJVa1hVaW41THhRYlA0MV9aaElRYVlZRFBhengxNkRfLVJyTGpoMzg3ZjhVckJCUzZCS1BZS3QxMHFQZXloVkl5ZtIBuAFBVV95cUxPTkVNemJJUnFmcjFnZE4wTDZ4Rkw1a0VsU2pZMkZUUXBOQ3kzZGVBcTlQZjJtcXRKWTB6MWd1elFRQkRteWJqckhwVWxfV1hvNHg0RjFZTXM5elo3bDFkVlo0bVFkVHQwUmlSWkdpeEJLLVBITE95QVh0MUhwTUZpUk5rRENSbHNuX1VwMG9YcVBPQUVxSnZBcmNTUVNEaTl1VDJDckxHWG9hSGdJREZMT05ydDcwN0w3?oc=5",
+      "text": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T18:30:20+00:00"
+      "time": "2026-12-05T00:01:00+00:00"
     },
     {
-      "text": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+      "text": "Huang’s Security Clearance Was Revoked After His Resignation From Nvidia",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T18:16:26+00:00"
+      "time": "2026-12-04T23:12:59+00:00"
     },
     {
-      "text": "Judge allows Kennedy Center to close for two years for renovations - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdXpnVlpLUmkzanMwSUItVUJoZFd1UTZ1X2pPdVF6RGZpRWtjTDQ2MkNrUnk3elZEb3pWc0xwM20tb3ZOeFhDZU9jNFppUmhhNmJwM1JQUXBWZGFHNC0zRGVQWFNoTlVsS1ZZZjd2R1l3XzYzTGJobHpOR1c5aHBZUWM4ejlVRUtsU2QyT1hjOW80TlBSOVNPWFNSOTE4SFhnaTdoYXZtNzZZd3g4cmc?oc=5",
+      "text": "Stock Market Today: Bitcoin Falls Below $50,000 as Nvidia Leads Tech Stock Slide - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yRDhkR2lXN0tXVWgwNU0yLUVxbDhLNFlTZzl1U3d1TndaUnJ3Q2I1T2o5N193Uk1VNS0wQ2pYS20wSlZxRDJQVzFwTU9GMXFqTWxQZkhUSGU4aG9USDNwVUJGNWtkSGZrMGl0czFoOUg2SFhwNUFVVXNybmFuLU0?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T18:02:07+00:00"
+      "time": "2026-12-04T22:40:00+00:00"
     },
     {
-      "text": "New COVID-19 variant Perijove is spreading in US: What to know - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWE5EelBwMGhJaEQ5emFXMmVkRVh0emI5NmV5V3JDV1RiV1oyeUg1WlVWaVp0a3lpdnJ3MG5Ec29tLW1NODNFQk0wZ2VQRUZ0YThUT3N0TnV4V0lvcldpSGxmQWc1SzVCMW8wTE1fMmk0U1pTTVRTc1hMZm1KT1F6cWFFcVZSRi1iNnF1THlBUHdMcmfSAZgBQVVfeXFMTXBhWW1naE84d3JXZDdVTVhvV3BkcENzSWk0UFpTZTNySkNaTzBvZWxFOEVTU3M4QTJlYl9JblhRZ25qeFQxdEFqSTdEeTVOTWtqbjZ6ODFMQTNuSmliOVdTRGdnQnl4dUFMcHp1dzdHWlFsZ3NuazhlMmV6Y3BPS0VVNUlvWklyZXlUTlFVampWWm9ZM29nYnQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T17:46:00+00:00"
-    },
-    {
-      "text": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
-      "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "text": "Three Writers Debate Ultraprocessed Food",
+      "url": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:26:04+00:00"
-    },
-    {
-      "text": "Crawford wants Jensen Huang before the whole Intel Committee - Politico",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWxzQTlJMUJ6MC13TGRDLTU1eW5BS18wWklMNWpQc05RR1ZORWtBTDRKel9pNWJtWjhIb21rV24taHJ3a0picGV5VlNXekV2a1JDMEFCcEpLRnZ0RWFzM2RPSVZfLUNHQUh6YXJ4RW1ubGp6Wktpbi0tMjV4NVRINkszd1VlRFBlaFg4Nkx6QmV3RGJ5LUc2cGxnX3d4YVN1czcwQjFDbw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T16:47:04+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T18:22:18+00:00"
-    },
-    {
-      "text": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T18:14:41+00:00"
-    },
-    {
-      "text": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:57:28+00:00"
-    },
-    {
-      "text": "FBI interviews former USAID officials about documents newly posted on agency website - NPR",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2V0MXVnZFI4R1JTNTRYM2VYYmJzVzBWdVo3cEphMGZrU2I4TmJ1ZlE5MXdLQ2trYm0wcS1US0tDd2MwWTBkN1Boc0QwUkNUTTluVGlYaFMyWldfcHVQZmY0T1JxZEktZTRPT01HX296Q29OOVRlclp2bEVLXzNOSUVMNWphU1k?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T17:42:40+00:00"
-    },
-    {
-      "text": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:15:03+00:00"
-    },
-    {
-      "text": "Trump says he could be involved in MLB lockout: ‘We’re going to have to let them fight’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGpDMHZIOER3ZFNxOXo2dXl4Rk5DSkZTYXI2SFplcVJjR1NyMlM5NzdIYjJqYzdQRmdXVE9mUnF3c0l4V1NCSkxHTUpES0NaWjBCU3RUSUpMZnpSYk10S0l3QWJvZ2FCZ3JQNGI2Q0NIMVRzeFlQSnFZUUpVQ2plaUpJdkFzLWVPa1M5RmZFY1pJZmUx?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T16:24:18+00:00"
-    }
-  ],
-  "col3": [
-    {
-      "text": "What’s a Neocloud? The A.I. Bet You Didn’t Know You Were Making.",
-      "url": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T18:20:00+00:00"
-    },
-    {
-      "text": "Montgomery County, Texas shooting: 4 deputies, child injured in 'hostage' situation - FOX 26 Houston",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObG44ZURxVk8taUtOemJSX3gxRjg3TWZkY1JhQkV5ZzJiYjdNcGxDUF9yYS1RQUljRUdBOXdDcTFzVklaX3YzX1ZwQy12LTRXOGdpeFVoMkhiQXhJLWZQdDJPQ25seDFtNVZQbTBkMXJneXFMdnZ4bUxJXzU3cHp0cmg4SmVCYlFKQ2owX1pnZmZteWFaT2RlX3lsRTF5Zw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T18:03:05+00:00"
-    },
-    {
-      "text": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
-      "url": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:51:52+00:00"
-    },
-    {
-      "text": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:29:55+00:00"
-    },
-    {
-      "text": "The Key Moment in Jensen Huang’s Senate Testimony",
-      "url": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-04T17:06:43+00:00"
-    },
-    {
-      "text": "A Second Child in New York Dies After Contracting Measles - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KZm94WEJJX2hhWGJtOWhnUjgwa0xHLUhCYzdSSFVmR0ZTM0lveE54N2RxakpGX013TEZ1ZjR1b21rb1dBUVF1aWQwUjN1SzJWanVaRk4zN3RzN3VWczk4d2NWT21IRk16OFpSU3c3NXA4VHM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-04T16:23:25+00:00"
+      "time": "2026-12-04T21:59:40+00:00"
     }
   ]
 }
