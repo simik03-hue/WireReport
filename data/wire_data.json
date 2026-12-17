@@ -1,46 +1,138 @@
 {
-  "generated_at": "2026-12-17T16:51:15.404230+00:00",
+  "generated_at": "2026-12-17T21:05:04.891226+00:00",
   "lead": {
-    "text": "Nigeria hit by nationwide blackout after power grid collapse",
-    "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "text": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
+    "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+    "source": "CNBC",
     "lean": "center",
-    "topic": "world",
-    "sourceNote": "UK public broadcaster.",
-    "time": "2026-12-17T16:49:08+00:00",
+    "topic": "business",
+    "sourceNote": "Markets and business news.",
+    "time": "2026-12-17T21:02:12+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Live updates: House overrides Trump veto on Epstein bill; Lutnick clashes with Senate Republicans, Democrats",
-      "url": "https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto/",
-      "source": "The Hill",
-      "lean": "center",
-      "topic": "politics",
-      "sourceNote": "Congressional/policy coverage.",
-      "time": "2026-12-17T16:49:00+00:00"
-    },
-    {
-      "text": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "source": "CNBC",
-      "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-17T16:47:40+00:00"
-    },
-    {
-      "text": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-      "url": "https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html",
+      "text": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
+      "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T16:40:54+00:00"
+      "time": "2026-12-17T21:00:10+00:00"
+    },
+    {
+      "text": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T20:57:09+00:00"
+    },
+    {
+      "text": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "source": "CNBC",
+      "lean": "center",
+      "topic": "business",
+      "sourceNote": "Markets and business news.",
+      "time": "2026-12-17T20:56:22+00:00"
     }
   ],
   "col1": [
+    {
+      "text": "Trump’s Grip on G.O.P. Appears to Loosen in a Day of Rebellion by Congress",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T20:51:26+00:00"
+    },
+    {
+      "text": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T20:24:05+00:00"
+    },
+    {
+      "text": "Venezuela's Maduro urges US judge to dismiss criminal case, citing sovereign immunity - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGVtQ3hDdFhiand6ckxqMjhPN1ZYVTl2TFJ0MzlubzdMS3NHWDVDZUd3UzBjOTNqYUE5WDhkMDR1VlpsMm5NcGlRSXBHMlVrZDdTTGVWUkNCQmdkNThEZEFTa0h1UmM1QkxLTnl1UVV3d2REcDdVVmZ0MHp3YXFEa0RRU1lrRTF1dUo2X0dHUVhYd2cwbzZjLUpwbnd5Q0dXcTBaa1Nvaw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:59:25+00:00"
+    },
+    {
+      "text": "Iran attacks most tankers in single day since start of war - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa0hVd0YzNm91WW93Y3FrNFp5RFZ0LWdZQWkzazBxTFVoOHh6eWRnanAwSGRFanI4NlFpQkRQQzd4NTR6UjdqWjA1TGJSSXIwTHFyWlFPT2dVWExSc0ItblF5MUJTYjFKTHZsZHA4a0x1YUp1RnFJRjBMa3k2MzZGVUVKZ2NERUFvSnlVWlpaeDJBcWpHVzRCaGg5czJDMkU1WkHSAacBQVVfeXFMTi1GVktTS3NJY0hER1lLZm9SMXdqMGtGOFRPQnQ1MkpYeTF5RUZEUEFNeE9EMW85YjFKcEctVmRaZkxneTRpQ3REWkhUNFdNdnJwSWo0eUFXZzk3STdIN24tMlVHcVBrdzFmN2h4TU11MWp2TkZiRXdDcWZJMnlVaFVQZ29jTG84TGNMalFlMmlxdDFkMzhISHV3VFFGdjJkQi1sRXFSTkE?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:48:29+00:00"
+    },
+    {
+      "text": "NC child dies from flu complications as respiratory illnesses rise - WRAL",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczdEdHNhdUdDUVRlNWRhbVJQUlgxMGxTRGlEdDBzem8zdTA1WGFQelkxeHY2ckVKWTZ3bldYS3d0VEo0Tm5lOFRLWFN2dGFHQW12QW0zY1E1bGZKY0ZnZ2VMUmFkRW9DZUZZTU5tVWMxa3hNemswY0E5Rk9icklOTFEyLWxwY0hHYVR0bXpmeEFFdkluQjBBQQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:36:46+00:00"
+    },
+    {
+      "text": "Erectile dysfunction, endometriosis linked to heart disease risk, new guidelines say - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQjNqSHBSNzBIWXlzV3lSWkJqamlobS1ObFdyZnJ2Z0xLTHBiZk9nRkQ5VTV6cTM2V1NjRnB5OHZnenVhRkdYWlM0dEJpUzZ5RTlsQzVPZm9rM180aWQ1T0NTYjQ5TnpMXzk4RUptRnc2cWlLN2ItWkh3a3BsVmRpcUdwNFBHZ1g5MUpCa0xxc21rb3ZCOUl3TS1XOXpvQ1hSdmlUMHZ1VUh6RE11cDZDdktYTWJ3dEg5X1JVamdiS0VEcEU3OWUyZA?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:19:00+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "America’s Population Is Shrinking. What Happens Next?",
+      "url": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T20:39:05+00:00"
+    },
+    {
+      "text": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T20:19:51+00:00"
+    },
+    {
+      "text": "Texas Tech QB Thomas Castellanos files lawsuit vs. NCAA, seeks CFP eligibility - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVhKdU5QcGNUNjZZbmM2ZUd1MWM0QVo3M29kY1BiQnFpazhxc1NFWXJPeVZiRGZRdFhFaGlvTkxHanJPOC1IQmVLaW5IbkpnNWV2Xy1VSzJyYkh1NmdOcGlhRENxdnJHOWhid01QbG9VbUFtS2V6UThDU09DS3RscVZSMGJmZWsxcFoxNlBsamJMc09VN21NVEV2Tl9PMGprMVlfT2RaeklPTzgyMlBJX21CTW02QQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:53:00+00:00"
+    },
+    {
+      "text": "5 charged in massive scheme to sell access to U.S. national security clearances - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDhfSGVXQWQ2VjAyLWVTcmIxRlRCT2ZBT2RyVkZmTTJ4N2J0MzUwNk5keEpCR18xNFpFT3BEbWZfTDlod3FtdWZ3aUZuRW5hcWxXWEJhUHF6TFpMM3VxOFBEQ2ZRVnNxbnlHSjZteV9EN3psRkZubXRUQ3hNM25OT2JRb2RqeEo5UFBJVC1YYTMyU1VGUDcySjFFeW5TUGY5MGVMTHktS0ktMU1aUWtacUJ4ampqcDhkdGMydmRNM1V4VlBfZm9yMXFyUQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:48:05+00:00"
+    },
     {
       "text": "NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries",
       "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
@@ -48,164 +140,72 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T16:39:54+00:00"
+      "time": "2026-12-17T19:34:08+00:00"
     },
     {
-      "text": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOHFnaU9CQ0pGeVhzS1kwVXczMWFuX0E4UHVYOWtsX0RrUnE0SFZtN2NXRkJ6NE5PVFZlQzluVnhUS2R5RDRtYUNCMFMySkVHNnpRNFhsc0tucjNtU2toMjhudlNnMXdKcEVFQklvZHJFbFpkN1pza2d4Qjl5U2o5YmVIYnNNYmRUZlpJUHJobGRSNWIzM2tRedIBngFBVV95cUxNdUpOVUlwZTB3LVF2LUY3Rk5iTDZvZWpZTkZIeWpocGJQQzZVbURUZDcxMHdnYW54NUlxb2lDU2JWOFVDWm0yemxlSkRBT21mWTdnMkpGR1g2WU9CVms5czVGYzlrc0U4Z21nX05Kd2VKeXJlX0lSVFE5NHJ2V2pXOUU5VTk4UjV4cjliSmx5My0tMmsxZmZhX25DYW1Gdw?oc=5",
+      "text": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law - NPR",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUZZT3Z5ZHBVbk5nR2JYQW1sN24xZkZSc1Z3RzlEeFc0Z0ZtYmlyY05RV0tXcFhUQXhuVVdXWjE3TnBCN2FrV0xaQ05GekJ5eHJwTHdJb3ZQUVNLWWlva09pZ25VOE5nNjhYbFMwbUgtMGljYkUtS3B0Q3BRSTEyVVRHd2I4bTJ5aTFMUWRXdw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T16:08:22+00:00"
-    },
-    {
-      "text": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T15:28:29+00:00"
-    },
-    {
-      "text": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration - CNN",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T15:07:35+00:00"
-    },
-    {
-      "text": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T15:00:04+00:00"
-    },
-    {
-      "text": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1ZWc3RUX1F4MFNJUjlBcFNwT3M0Sk95TEJjcWp5OVJsYXFLXzRYNWJZUWN6ZEpPVWNNeGkyNGFYVm5MZkRIanB1dTA3dDctSEM4RDRGVGZ4V0tXTmYzZXFMTlFlYXFibnJBb3FpT0ZOajdlamgyMHplZ1k5Ujd4VmhvQnZUM1NFQ1RZV18wNmZBYzNEOThXS0ZSRlVhSU9fR1hBSlRR?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T14:10:45+00:00"
+      "time": "2026-12-17T19:04:18+00:00"
     }
   ],
-  "col2": [
+  "col3": [
     {
-      "text": "Immigration in Outright Decline, for First Time Since 1930s",
-      "url": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+      "text": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T20:35:00+00:00"
+    },
+    {
+      "text": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+      "url": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T16:24:41+00:00"
+      "time": "2026-12-17T20:02:39+00:00"
     },
     {
-      "text": "Lutnick Blames Bessent and Everyone But Himself for Nvidia Chips Sold to China",
+      "text": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-17T19:49:58+00:00"
+    },
+    {
+      "text": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-17T19:45:47+00:00"
+    },
+    {
+      "text": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
       "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T16:07:28+00:00"
+      "time": "2026-12-17T19:22:20+00:00"
     },
     {
-      "text": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’ - Variety",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXB6VXpUa1kybzAtbnJYMGdkOTVWOTRCSjl3OUJ2bUZCMGZ6OURDOTgtMnk5eFlzUDl0YTZBUWlyV3JLWVcxYjlseE1KWmJmMkF0aVN4SkNnc0FKQ3V0RWRoTDZjbk0yOTgwZW9IdmJkQkdzX0lTTnlJT3N4eS1YLTNMTDVRVnhpcTB4bw?oc=5",
+      "text": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmRYb3hHVUpKNDRzczI4di1uZ2JxNHdSTldpc0l3QUFmMmVHb2lZYndxcFJ6VktDNUZ5dzhPdkh3N1VoNVplajdMS2g3R0FZNHFpSElRSlNVMTdzcUZWVVRzZC12VkpGOEtWRGhtTGdKRmZtZWlDU1JhZXF2WkdQSm9UQnRWa05sM3oyVEZoNnB2UHYwR0piQm5nekR4NU92X1RoRnR4d1dEeVlfTmVFYndwZk9vZ2s?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T15:18:00+00:00"
-    },
-    {
-      "text": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T15:05:36+00:00"
-    },
-    {
-      "text": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’ - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZVNWQzZkhHaEJWUERIclBGMjEwdnF3NWZsOGhBMGdnd0R0TFZCVG9Hdy1FSWxUSS1TdTFkM2Y1ZVhDbDJXZXFNN0xKcVQyeE43SnQ1WjBEYWxydXA3em1fOWdaOFhJUXNOUkFiWXY3WHBYSm1WWlNJR0laOEhnTjhOc29KaXNGZ3htTA?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T14:59:07+00:00"
-    },
-    {
-      "text": "Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T14:05:00+00:00"
-    }
-  ],
-  "col3": [
-    {
-      "text": "U.S. Population Grows at Lowest Rate in History, Census Numbers Show - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54d2YwcEJRZzEta0lvNFhSbWtXNlNEalVubUtQQjBBRGlQZnl5a08zVmp0QjRscHZqQUhvOVR0eUVhVF9Wa2M0M05qUk9CQkZROVZFaXJoXzFHTW9VXzJOcDllbzZRMjQ2VTNFUy1iZ3g?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T16:24:41+00:00"
-    },
-    {
-      "text": "Josh Hawley: Republicans Need to Change Course",
-      "url": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T15:39:08+00:00"
-    },
-    {
-      "text": "Luka Dončić and Austin Reaves combined for 77, but JJ Redick saved the Lakers’ day - The Athletic - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ2UwSU5kZmJmd25OWmsyVW9SRkVUMXZmTzdPQnVHcDZNN19Qd1NHWDl0UkRyQ0pRSGtfNlNSbkhNMlFhVlJkdjlLMTFYdWRLZXhOa2VTVW5QU0VmZEhGRkw3aGVocFZ4MzgtYldYSy04dXJpUWNJNzhydjQ3eGJxRWZ2b0VSVzg1Q2FSSzduWlBiOWpROXVLMjAxYw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T15:10:29+00:00"
-    },
-    {
-      "text": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T15:03:36+00:00"
-    },
-    {
-      "text": "Immigration officer in fatal Alex Pretti shooting likely in hiding, former US marshal says - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY3FGYTF3Nlk4amw2a2UtQjVPT055bFFCX2xpcmhYVlFvTUxDLU1WcXdSRjVtQkZHQjIyR3JnQTdyZnJZS2hublNxNEdia0xiRWRnMU50UzBzV24tRXRJWFViM1h3TXAxTnZJa01TYm5vekhzT0JlTGhINlJqa05uWV9tVmxjakFaam4tM1RKMWRSUE8xZE1tT0hJUERVQ29MMTZNTEZObVJscHlpd3M2V3JQRlR1akJjZ3dUVG9zbEl2UdIBxwFBVV95cUxQalNTdHh3MlAtc28xRUNVc0hyUFEzdS1Dc2dNZWkzcXc0Q2RrVHdHTVF3UGNnb1p2NHVCYlgyRlRSTkdlbmYyQ21sTThoODZhS2VPQU1aOUI0OGVzcEQyQXJZMVYyb0lwaEVHY0lacnIzci1HWEtYcmM1V2dTYXFZS1NxMnU0SjBUOElvekU5NzJmY0paWHV1TnhWNkVYTkdyMkl2YlhuVjZ2Z1JGR3c2UWJnRHpLQ0tDemNsRTQ0YXY5Q0VRR0FR?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T14:44:00+00:00"
-    },
-    {
-      "text": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T14:01:48+00:00"
+      "time": "2026-12-17T19:03:00+00:00"
     }
   ]
 }
