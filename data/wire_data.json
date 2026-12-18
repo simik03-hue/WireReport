@@ -1,46 +1,35 @@
 {
-  "generated_at": "2026-12-18T17:51:28.636524+00:00",
+  "generated_at": "2026-12-18T21:49:39.532937+00:00",
   "lead": {
-    "text": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+    "text": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+    "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
     "source": "CNBC",
     "lean": "center",
     "topic": "business",
     "sourceNote": "Markets and business news.",
-    "time": "2026-12-18T17:50:40+00:00",
+    "time": "2026-12-18T21:47:27+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "text": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "lean": "center",
+      "topic": "world",
+      "sourceNote": "UK public broadcaster.",
+      "time": "2026-12-18T21:45:15+00:00"
+    },
+    {
+      "text": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-18T17:50:23+00:00"
+      "time": "2026-12-18T21:44:21+00:00"
     },
-    {
-      "text": "Live Updates: ‘We Are Jacky’ Family and Officials Proclaim at Liang’s Funeral",
-      "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T17:48:16+00:00"
-    },
-    {
-      "text": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T17:43:00+00:00"
-    }
-  ],
-  "col1": [
     {
       "text": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing - ABC7 New York",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5",
@@ -48,7 +37,101 @@
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T17:39:00+00:00"
+      "time": "2026-12-18T21:42:00+00:00"
+    }
+  ],
+  "col1": [
+    {
+      "text": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+      "url": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T21:35:54+00:00"
+    },
+    {
+      "text": "Theranos founder Elizabeth Holmes files motion to vacate conviction - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDNKV0lweVhQWHdvbzdWSG1EN1JrUk1JOWxVWGQxdnRabFNVelZIWk80UWpZLVFJb2xKUENfeFpmdndUS2FuNllRUEc4b1pfTGtHandWV1VGZGw5MnQzMDBfZVpQWHZJNE9FREgxRzg3ZW1JNXp6bVdieU12UWkzWWxxMFhHeHl1YlhCU01QVXpaYWxUbnVUNDljUHhJZVFKSzR6M1E4aTFUYnVSLXJfV1BVa1o?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T21:05:05+00:00"
+    },
+    {
+      "text": "USMNT in final stages of hiring Roberto Martínez as next coach - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczRTdXM0ZFRxOHJESUtLb2N2Y19ZbUdOYlppcVpyVmYzeXNrd21oOHRVR2ZvakhmLWdiSDgxMWszMkxUdVZaSklQbjI0R1hCN0gwbzgwSUdSX3dmTkFLY3hXaTM4bWpGeFUzZmtudG5GcFBVejNycjYwRDI5ajQ3eloweWRMcWpWOWpqQQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T20:32:00+00:00"
+    },
+    {
+      "text": "Pilot's whereabouts remain a mystery as NH plane found abandoned in Canada - WMUR",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55ZUdqcWhsRjZUNWQ5UkNXOW4wYjdrNDlaSENjSzc1Tk5hS3hYRTNvNFpKSDVDeFdHX1UzSU5wTG9MdUNWUjFRSlB1dHJDRkl4YUFzb2ljUUtQSzBzd0g0UVpWY2o2d0JsOEpoaG9BSQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T20:09:00+00:00"
+    },
+    {
+      "text": "U.S. Measles Cases Are Surging - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ2NpcjhDMFVFd29NTG9TWXBLWGRUZWVFUUt1RWpwemszbzVhcHRxVUhTQ3BCY2xHSXV0X2dKNTV2cHJ5SDJsSnYwa2l6Vk9NSFlNXzdwWHlXVFVCQnVDSUpibVhoeE96R2RZRTNaRF9ydmJpeWlpQnpoU25YRlVnOHdKYUU?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T19:37:20+00:00"
+    },
+    {
+      "text": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnByTnBGYWMxXzBhRTEwNkxUSFd5c2Y3SjhYVndRM21IYlJkZW01dHJyakcwQW1RNFJzU05tek56cnZ0R05QS3VyUjdhUk95c2ozN2pKRHBTUnJSUnZaWXNTLTZNd09FeUlGYnpQb2dwOEh2NDYzLXJCb3l4QTlGQVNCNS04OFhzN1QzYm5aeU5rdU5RNHRWQkpuRkVBNzBVaWJZdF8tVDN0LThQWFhiWg?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T19:10:00+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T21:27:00+00:00"
+    },
+    {
+      "text": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
+      "url": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T20:42:41+00:00"
+    },
+    {
+      "text": "For Trump, the Reckoning Is Almost Here",
+      "url": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T20:14:41+00:00"
+    },
+    {
+      "text": "‘We are Jacky’: Mourners pay tribute to Chinese immigrant chef fatally beaten in NYC subway attack - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckxXTDNkeFAyZHlkdmNpVzFjaUREaEtSSzdkdFBTLXA1YzkxZGg0NmZJVFRkYWJYNzQtOVh4SFVfZDg0V2EwWDdnTU5QLUk4QVNVUlNVbW1jMno0MW84OHRxSHFQa3B6VUhvMXJaRTlvRWN5OF8zVWw1bzFLQ19QWFZpWmRYTzZZNVk1Slg2T2toUk82QUVTQzFWTHIwNXBKWGF2OUIxcS1CVldUV3huTFNxWWZUWkdh?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T20:03:07+00:00"
     },
     {
       "text": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
@@ -57,155 +140,72 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:35:37+00:00"
+      "time": "2026-12-18T19:24:04+00:00"
     },
     {
-      "text": "Nice Sweater. Horrifying Backstory.",
-      "url": "https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:30:50+00:00"
-    },
-    {
-      "text": "‘Avengers: Doomsday’ Conquers All-Time U.S. Preview Record With $75M; ‘Dune 3’ Rises To $20M - Deadline",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWY2V3J3UVpMWkZSOXo0ejlnV2NrQWx6SzNObGh4R09JQ19UclpkVGFtc3Y1RFZhRTJ5dUR2QmhBbnR3TGk3R0otUU93ZDB6X1RHU0czZENSdDNUVEt6RlBnMFZzaTk3dWQxSGEyejNFTTN1MlNGa2hHTFpsS0VIVjBB?oc=5",
+      "text": "The Star of Bethlehem may not have been a star at all — or any other cosmic object - Space",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdmYxamJ2akVoT3VoTnNWZEZlemprRVNVY3FFUmw2QWFlLTl5dDZqNmI1dGVuWDN6eFRyTU9obkM3Yjc5RUVLODB1Y3dEZmhpX0RTMVhWeFVnOVl2c0Vod1B2amg1SDd5VVdUVnAycWVkdnJCbERWTHhlOEl0TS04dTVHNENldHdxR3NSYjRleURyX1Z0Mi10V1hqUW9zZVdXeTZ4dVJRa0tIeVVCcjNIMXo2ZHduMVNmYWc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "text": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
-      "url": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T15:46:23+00:00"
-    },
-    {
-      "text": "Five Stunning Prices Approved by Medical Arbitrators",
-      "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T15:38:30+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3hnXzFNaDJCQ0d0bmRBQmF5LUNBdGY0MEIzVGZpNHg5SWlBcFVuSl9Fa3VzNkpwTHN2alpsUnFLMnY2TVRRbGh3TVdLbW1nUXM5aVZHeGljWFd3cWhLS3RONDNKUnlUZFJpZldJYW9IMUZFTTdnSDV2T2E5OFVjR1pwRC0tcGM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T17:16:00+00:00"
-    },
-    {
-      "text": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
-      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:34:31+00:00"
-    },
-    {
-      "text": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:26:21+00:00"
-    },
-    {
-      "text": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts - NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdncWZkOVdjejU4VTdCMmNEcHJ3M3Z5SkE0dVJ1OGRuVERXb3drM2FJSC1MUnh0TlBaeEdFSS1vcTVlamRnSjRqWFBqQUlUOG5qV1JpNklUcUNqQjZJcVJIbDF0V0F3ZXVTY1NqUjNjek9xSW1aUmRqNHRzOE1KSW12U2c2MzNEUGNkdFotUQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T15:53:15+00:00"
-    },
-    {
-      "text": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T15:46:01+00:00"
-    },
-    {
-      "text": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T15:35:20+00:00"
+      "time": "2026-12-18T19:00:00+00:00"
     }
   ],
   "col3": [
     {
-      "text": "Theranos founder Elizabeth Holmes files motion to vacate conviction - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDNKV0lweVhQWHdvbzdWSG1EN1JrUk1JOWxVWGQxdnRabFNVelZIWk80UWpZLVFJb2xKUENfeFpmdndUS2FuNllRUEc4b1pfTGtHandWV1VGZGw5MnQzMDBfZVpQWHZJNE9FREgxRzg3ZW1JNXp6bVdieU12UWkzWWxxMFhHeHl1YlhCU01QVXpaYWxUbnVUNDljUHhJZVFKSzR6M1E4aTFUYnVSLXJfV1BVa1o?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T17:02:28+00:00"
-    },
-    {
-      "text": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "text": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:34:16+00:00"
+      "time": "2026-12-18T21:20:51+00:00"
     },
     {
-      "text": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+      "text": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+      "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-18T16:21:48+00:00"
+      "time": "2026-12-18T20:36:27+00:00"
     },
     {
-      "text": "Smartphones have been two-handed devices for years—wide foldables make it official - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXI0QzBueVJ6NXJJal9mc0s4WUUxME1XUzlaY3FhRlZvcnFpaHFYeUotMW1nV3QtbERrVVdfMElQbnM2a082czdCY2JzYnl0Xy0xX0Q3aVJRd2lWczlWWnFsY2FON3lGZ3JGc3paZ3NFMnFKMW4zLV9mNUExM3F3WDBvd0JwUDBDMVloQnAycGNaNGpGZGwzUkJITXoydlRXQWpodF9xQzA4Y0R5Q3pILXQzeDBMdlV1RlJLREtHZ3k?oc=5",
+      "text": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T20:11:03+00:00"
+    },
+    {
+      "text": "‘Scrubs’ Producer Found Guilty Of Rape; Eric Weinberg Faces Life Behind Bars - Deadline",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXJoTDVzU3ZVczQzbHVNRVZnNHpxanJhLU8xQ1ktODE2ekVXaTMyN1lxTFpXNnJYN1Z5UGRzMUpMOXo5U1M0MjNwR21aS05IZjlQVWJfdEJkR0g5dy04MG4tTDN5djAtMUlDQThKVTNncnJOdEV4N3hhNW5JZ3J2ZA?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T15:47:52+00:00"
+      "time": "2026-12-18T20:03:00+00:00"
     },
     {
-      "text": "South Carolina Republican announces House retirement - The Hill",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR1V6YWlFVHVOVlp3OWxZaEUyVUVxM1JxRWhSS2haWFdBU1gxd2pWOUFJc0JfdVZvTnUzVEdQTGFLTG0wdGRKa0NCcmc2a0Z4dGJIVHVfX2Q0S1hOV3RIbFFKQlpkZ3A1d3hDaDExNm5zcV9fQW4yMmtySkNlUUsxM3NB0gGHAUFVX3lxTE5NOUczNUlhdlE3MTAyNDhjck8zSFFLZjlTV05QQnBDTFVFWmNRS0JPZEw2aUhHVHZLeUZMbUJ5bDV2TDZSNGVYMC1MaUpDTUFyUEl3TlhpeXplX0pmd1dqT29sV2x1VFpuZWdKZUtTajIzLXM3bEZ5NmlyUUVraUN0bTlvS1ZMdw?oc=5",
+      "text": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVwendodlFwUFRiU25DY0ZibFJvRnY1VjFyb2p5VjA0RXdkc1NPQWx4bHNLTjB0eHlCRGN1N0JSQ0ZKU2d2S3k1dFNCSlNGS1BIWi1VQ2hLNU5YazNXV3NSX3pQTU8wSElHNnZ2cHpObUJTSnUxd0k1czFUdmZhdXJraHB2ck1UeGdwRnJaV3hOZw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T15:43:00+00:00"
+      "time": "2026-12-18T19:23:25+00:00"
     },
     {
-      "text": "Indiana appeals court overturns Richard Allen’s 130-year sentence in Delphi teen murders - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
+      "text": "How are forests responding to global heating? Tree ring data has encouraging results - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXAzWExiOGR5Y1pkOGc4WElVZWs5SU9abWhaakhKelVkZERJX2Mwel9kMU9qSTJkTW8xOVhWdzNGanVKX04wU0x0WFRXWW9hRTJEa2RmTWF2TDc0dWljUi1UdGVDWVQtMmQ0NDQ2Y19hSE9qTWRaUGhhUHVmU1N4LWJTZ2pZcUJ6b0FOMGhvdTZEUHhYQ2FWbGQ0cw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-18T15:24:00+00:00"
+      "time": "2026-12-18T19:00:00+00:00"
     }
   ]
 }
