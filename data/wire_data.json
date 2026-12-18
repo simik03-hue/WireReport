@@ -1,102 +1,147 @@
 {
-  "generated_at": "2026-12-18T00:40:49.758782+00:00",
+  "generated_at": "2026-12-18T05:57:18.004794+00:00",
   "lead": {
-    "text": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
-    "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
-    "source": "The Hill",
+    "text": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
     "lean": "center",
-    "topic": "politics",
-    "sourceNote": "Congressional/policy coverage.",
-    "time": "2026-12-18T00:35:11+00:00",
+    "topic": "world",
+    "sourceNote": "UK public broadcaster.",
+    "time": "2026-12-18T05:44:39+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Texas Republican calls for firing of Pentagon's No. 3 official",
-      "url": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
-      "source": "The Hill",
-      "lean": "center",
-      "topic": "politics",
-      "sourceNote": "Congressional/policy coverage.",
-      "time": "2026-12-18T00:30:42+00:00"
-    },
-    {
-      "text": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "lean": "center",
-      "topic": "world",
-      "sourceNote": "UK public broadcaster.",
-      "time": "2026-12-18T00:17:57+00:00"
-    },
-    {
-      "text": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-      "source": "Google News Business",
+      "text": "Texas Tech QB Thomas Castellanos eligible for CFP after judge grants restraining order - The Athletic - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkFqZjg2amQ3UHBGOHA1eGZiYnFZRWY1X01STGExSVpWU0dONWdfT0lUcHcyaXRqTHEybDVReUJYS2lQQ04zZW81SFJpcDdmaTJlb0RRLUJBb0VmMVYzRk52WG1RZGVWb0ZqV2dyNzREeHVTQW9IWVBXeWYtYnlTMDhMOVE4UFQ5dEdOMkdoT2pDU2J2aUNPWTNpY3JXT29qSWpHdXdxaENoVUc2TEJIOHZR?oc=5",
+      "source": "Google News",
       "lean": "unrated",
-      "topic": "business",
-      "sourceNote": "Aggregated Google News Business topic feed.",
-      "time": "2026-12-18T00:07:59+00:00"
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T05:06:00+00:00"
+    },
+    {
+      "text": "Opinion | Answering your questions about getting another measles vaccine - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFZGazRKT2lXVDVpTlo3T25sMUZjdDNqZnp4ZXZvM1FtNmppbVl2ajl6VmFGV1NJRnAzckxtX2puYzR4TDJxZjNVWGxvWjVOcV8xT0JsSV9VUl9OZWV6MElyXzg4RGdQLTVvSDZ1dkNtdkJDbnBWZ1hWY0pNTnZWdkdtV2tXRXJpT0FNUTdkYzlJbGdELW5uZV90LWNBSV9tclRQbElkb20?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T05:02:39+00:00"
+    },
+    {
+      "text": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T05:01:12+00:00"
     }
   ],
   "col1": [
     {
-      "text": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
-      "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+      "text": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T23:49:46+00:00"
+      "time": "2026-12-18T05:00:17+00:00"
     },
     {
-      "text": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
-      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T23:09:06+00:00"
-    },
-    {
-      "text": "US sees more departures than arrivals amid immigration crackdown - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXlOU2tHdTY2TTNJUzQyWWUtc25ZaC1mZ1VOMV9ZSDMxMk9yUmNfMk9qcHp3eGM0ajcxZG43NU15RWowSC0yMTJBeWdxam9QN05CXzl3TzBWQm11M3hXci13dGRqRy16bFJOVHJCWkJSZUVQSzNGZ1hEd01vRURkT2pCTk1ESFJUQlJkTFhucGxWc0theTcybE5xNFowZ9IBngFBVV95cUxOYWl2UE5uR25WQ3VBYlA4a2Y5TkxCSGI1dnRnUWRCRGdsd3NZSG5zcWdEUkxzd09VMG96NE10ODl6NmxGR205akwxN0d0Tlpxc1BKcmZHU0xyZkd5SHBJZkx6ZTkwWlY3Uk9MeDdQNUhaNW1aRTlsZ2FLSWZnd01ZMXNWRjdwSGFQUkZlcmVtQ1R1SVN4WkJQOFpNNzYyZw?oc=5",
+      "text": "Lawsuit accuses Trump admin. of trying to \"ram through\" D.C. golf course and promenade projects on New Year's Eve - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeExPQ2lZdG1hcTFrYnpQUEhoUDFQN3diTlJuY3B3aW9SV3dDZVhjdXItM25WNTRxZUlzXzlKSE00Z0IyRms0azV2NkF4ZFI2X0Q3YVdJaEZjcDFER2Q5UGkzbDlscFhhYklrajlGQ3ZYUHQxcFZUZ3d4bFlrSWJpdHlFdl9hZlFrcl9YUndMczFCaTU5?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T22:36:34+00:00"
+      "time": "2026-12-18T03:39:00+00:00"
     },
     {
-      "text": "Common sexual health problem linked to future cardiovascular risk, research finds - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDlIdlNpeWRhbHp6MVFUcDlGMFQyWThPZXdwQnlMRVU2U05oOFYtc1dySVZGOHRFSi1GLXBucTdlOTFKa3pzODFZNy1PZ0hLSFpKNUM4Wk9iX052Q3cxZy1yNkI0NkF1NVI3aklVNDk4UFRhYTV0Z0RiZ21iZjR1NnRVS0NOcWpvTmJuaW5BZzVxUkxGN0tkYWdRbkp4NDU5WWQ0SVRlblp2Szly?oc=5",
+      "text": "Justin Timberlake Reveals What He Told Britney Spears Before Her Abortion - E! News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWk81bmFrM3haQW5zOWtiRE54VXhLUHpwRWJSMVdoN09OLVdiMnVlQW0telFwcjRqUlFldWJKbFpNSVM2VlA1cWpNdk9pQlplRUJwZG1JTm51OXNpejA1REdBb193NThBb25NNzYwYTBYVnhmVzhJNHgzWGVHb0pFV1RlSlhSWTk5OEJNVXdSbkk0RFN1YnRXSjBKcm1oYzNFa3hWazlDdFprdm1jRWYzdQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T22:00:47+00:00"
+      "time": "2026-12-18T03:28:00+00:00"
     },
     {
-      "text": "Epstein Files: Congress Votes to Override Veto, Rebuking Trump - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZdEtDT1F6a1hpRGh0ZkEySmNKd3RyUXRtQllrQzR0T2pXUzg2OEJQRmk4V2NMM3Z1eF9mUUFrZVl2dVdlX0lRVlVQUjIxTUtGM3RlUmlFb29wZTl5MHd5cXozbXZrLUdRQ0JqX2thOHBXd25aQnFyT3dyME8?oc=5",
+      "text": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T21:51:58+00:00"
+      "time": "2026-12-18T03:13:00+00:00"
     },
     {
-      "text": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-      "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-      "source": "NYT",
-      "lean": "left",
+      "text": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRmVFbEdBR2pVdjQ4djJZdmZmR2dRQmc4bENuY2VZalRUWGRSQjc3SVRqdjhqeDdqZi1paGJwS0hYZVpVOXpsYXVWME5vV194SjBoWVowMS1SbHEyTmtZNmkxWm5EY3ZJS3lJZlFJbnI2SmRBZGg0TmNzZ2p6aXRJWEtqRFVlZHBfWFlSM3JoWUtOYUFHZDQwNQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
       "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T21:24:03+00:00"
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T01:41:29+00:00"
+    },
+    {
+      "text": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T01:22:35+00:00"
     }
   ],
   "col2": [
+    {
+      "text": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T04:44:29+00:00"
+    },
+    {
+      "text": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T03:32:43+00:00"
+    },
+    {
+      "text": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbWhLMGtJbGxyOHVSZUdOTEhOMnNRbTNINUloMVRCSlVyWjlNRTZiOVJMRTRQOEZrb3JFN1M4Z3k5MUd2YjExd3hIS3ZwQlRuUDRWQnBnZGw0RjRUSFlGOG9DWmFGOXluUi10VWJOYUw3TGt6TzlOZGVNVTRJVWdIUU1hd09YTlYwOTA0b2xmNm1DZ05RbmVlMW52UnJhQkU2TUw1eTFPZDRoZVNzeUpuNk9qLVNlcmhMSzZnd0U3QmdqYVYyeU1OSFRoX2I1QU5zanAzV0N6SnhES09XV1ZPSzV3Z2JlXzVzUXFIQXBTODRVMHluV2EySDVlWDlFbV9VOUE2WA?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T03:23:00+00:00"
+    },
+    {
+      "text": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+      "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-18T03:03:42+00:00"
+    },
+    {
+      "text": "Judge orders release of girl, 15, arrested after fatal New York subway attack - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iUnpLa3JTTDdkWkNReHk1cmhpTDFXcXJOZ1Q1RUtDOUhvbUV5TWZpOFZLZHNMVDdCMEdzZThpdFlzY3c5X0JVTWhuZXRPa05jTHBlVnNXcFdvYXM?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T01:30:09+00:00"
+    },
     {
       "text": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
       "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
@@ -104,108 +149,63 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T23:22:53+00:00"
-    },
-    {
-      "text": "Burnham Vows to Scrap Britain’s House of Lords in Sweeping Overhaul - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZHlicXMzb0lRcExQU2JMNXoyV21FbHZlUWUxY0QwS1c4NVhpM09Zd0dsUDJYakhLcU5nOTJpQ2VqWk9DdXN6allBZTZDUWZmOFJta0E3Z0lxUnN5aVhMeGFJSjhTNTc4Ni0xT3diN3ROTjhVcVA3bTNIUmlRZGJwWTR5SnNVT05mZC1VTjJFWQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T22:44:53+00:00"
-    },
-    {
-      "text": "The minimum wage has been $7.25 for 17 years. Some Democrats want to raise it to $25. - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRDNKa1hvZURBY2o3TzlXVzdVdklCdC1pamcyWGtfV3Azbllycy1jek5mVUJMRFE3dWc5bHpnejE3UnFhMUxNbi1XNmlISl9SV1dsYTFOaV90VXE4OUo4WlRLUmFOdTdXU2o2aHdldmVnb3Z1U25DQmNPcHM4WGRrSy1R?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T22:11:39+00:00"
-    },
-    {
-      "text": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-      "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T21:55:34+00:00"
-    },
-    {
-      "text": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T21:41:00+00:00"
-    },
-    {
-      "text": "Texas Tech QB Thomas Castellanos sues NCAA in Texas court, seeks to play in CFP game at Miami - The Athletic - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRkFqZjg2amQ3UHBGOHA1eGZiYnFZRWY1X01STGExSVpWU0dONWdfT0lUcHcyaXRqTHEybDVReUJYS2lQQ04zZW81SFJpcDdmaTJlb0RRLUJBb0VmMVYzRk52WG1RZGVWb0ZqV2dyNzREeHVTQW9IWVBXeWYtYnlTMDhMOVE4UFQ5dEdOMkdoT2pDU2J2aUNPWTNpY3JXT29qSWpHdXdxaENoVUc2TEJIOHZR?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T21:22:21+00:00"
+      "time": "2026-12-18T01:11:04+00:00"
     }
   ],
   "col3": [
     {
-      "text": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "text": "3 killed in latest U.S. strike on alleged drug boat in Caribbean, Pentagon says - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ORXlaU18zSFloSmtSUlJUdXZfRk5feGpxOHNHTHVMS2c0UkkyMC1UTjU0VHNOOVR5dm95eFEzZVI4c1VuM2RvdUlHZ0xuZVRRRnNCQW9OY21FbXBuNm11cXBqVTZOQWJGUkh0SmVaT1BJT0NYSHc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T23:14:00+00:00"
+      "time": "2026-12-18T04:38:45+00:00"
     },
     {
-      "text": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "text": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’ - Variety",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3YktrX1BPM212RDZmcUhvRm1mYWRHaE1peDkzUjRuNDdvbnlydnhQWTg4WklCOFphNjNhZDQ0VWpka1pwQmdOdlJhcWFQcjFVUUR0MmJTQlhfYms4Zk13eXNmMDZGTFFrdzVScmdvd2VMWElfZ1R2bA?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-18T03:30:00+00:00"
+    },
+    {
+      "text": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
+      "url": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T22:37:50+00:00"
+      "time": "2026-12-18T03:20:49+00:00"
     },
     {
-      "text": "4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnhxaUVuLXlac3FLZ09uN25ET0ZWS1FZNzd0a3liSmZwalJvaGpkaGFyX3JmejZqSk0yc1NKRVkwN1g2eENlX19lMEk0emc5ejI2dFhKazc5eUFXMVZBaFpOMEVTUUVkWkg4RnNib3JtRkx4WWhBdnk4aVJ5ZmtmZ2Q2N2Y0eDFJdmVSLWZqcHBLenJaaGJvaHFSeUF6UHlTQlJHeEZoTlZ6MWZpNnlF?oc=5",
+      "text": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler - The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFN5MWhoWk9WN3p0V3hkc1YwdDlTUm5ocE13TDVPUVRoSFBxMURBVnZQRmczdVhpbnF2ZnZZSkdKaEVLbGtEM1RiTlR5QUFlb1AtZjZ6QmVzWUxaZHhNOUhVLVE2dTlLcEJiY3dXbTQtSTYxMDlEeENPVWgwWkVQUmwzYklXTmtNa3JPVnJnUWk1bEUzYzBhcUdTMll3YklpcFZyUERsbFJtTHp5aV9sNmttb2VpMlpPWGxfVl80Yw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T22:07:50+00:00"
+      "time": "2026-12-18T02:00:17+00:00"
     },
     {
-      "text": "Congress Overrides Trump’s Veto of Epstein Bill",
-      "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-17T21:51:58+00:00"
-    },
-    {
-      "text": "49ers vs Chargers Predictions, Odds, Expert Thursday Night Football Picks & Props - Action Network",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN29mWVBzc0J4ZWdzdWZreEI4Sk9jck9ZV3hhZE9xRmxUdlpYU21ZdUFtWldsekpMSEFnUktpT1o3a0Jlbml5RGlDckpTWHlWUG0tcEpWdmZNV2JpeDMzYjF3OTBaUGpERGx4Tm1WSVpFMUdKNlZEbnhvZmFPaEhiaDFVNXhXWnRING12VHVURW9qdjdLSUtSQ1RPdjB5c3pTSDctTXg4YWgyb0h4cTQyWkN2QkJyVElJR0UwYXRTejM2VzlvbGc3UGN1S0V0RVlIN2NIRw?oc=5",
+      "text": "Niners-Chargers on 'Thursday Night Football': What We Learned from San Francisco's 31-21 win over Los Angeles - NFL.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNanZIeWtFUEpfSHIxTWZBLURxVnV2WVNhX1dENzNUcmxWRlBPNFZmM3VBeFV5Wmh3S05USFRza21STWRUZGNSdEhZQnB3UlAzLWQ2WURDNG12RFBERmVIX29FN3JnZ0c5b2doQ2NxcUItbmp2R2RXLUtud3Q1TzlQa2x4UWtoYTJDZlRydEM0UFVEbDJhWE9DZk1tcWJzMmRPV2MzMjdmNEp5XzIwMXVyX3ZLSHFVYll4R19Bamd3aWVRTHBjSXlQRlRuZw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T21:38:25+00:00"
+      "time": "2026-12-18T01:25:00+00:00"
     },
     {
-      "text": "Micron stock falls despite handily topping estimates amid high expectations - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPanhINTgweExfc3N4VTFrWXRkSEg4czB2dVdjZGpVamUtcHlUX1N1M2dRVVByakhWRG44MU9EUDBZcjVXcWl0ZF9meld2RkdPUkxKV0FvV3ppMmZ4cmxOX3pLR1NPRDM0TjVZb2FtZ1BQc01FanFHTzBpeUN3WWtKYmpITkpfQTFhRFlrR2dVUE85QlBJelRnd09OeFp4aDlBRk5NTXNRQjBlWFR3ZW56allPZU9Ud2tfcmxuQWthTkJ1NXR0ZHJFTXQyRHdoUG5ZdUpfaEdR?oc=5",
+      "text": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMk1URTF5SWZIampVaC1jbUFuemE1ZW0xOGZ2ZHNkSzN2Q21sTlFKMFFZdy1saGVHcFhacktVQzlTbjI5VEVUaHBxSWlJNWh6UTdfZlQ2czhGVGN1eU81ejFpWXUtTDdQQ1BVSFprWTFYMUhiTDVoMTRybmxhV0J0VHN0TGtJckFfR0tiZThqNGJEdnNLakFiYW9rYUpVRTNoUWRwVE1JNG9UaUV6MmfSAbMBQVVfeXFMTzZvNjNUV3g4a1N6bWpVLXpvU2txZVFtZXBCU013eWdDTjJNYlp3V3JKNHFNQjZIemhIekZ6OFFMTkgtUzRrTnh2dUFzNzZZa29Vbl8tVG0zQmQ1UlgxZG9Uang4cGNKMEdtZWMyTE1YWTlOazZ1Q2tuYW9SakJvMmIwRzdnTnQySzhVQ3BtdXloTGNOV2tlcUxTWTg3YUp2Q3RiZjhwYmJzb3hVSzlDekRrekU?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-17T21:21:03+00:00"
+      "time": "2026-12-18T00:57:37+00:00"
     }
   ]
 }
