@@ -1,34 +1,128 @@
 {
-  "generated_at": "2026-12-20T19:13:30.626821+00:00",
+  "generated_at": "2026-12-20T22:34:02.928320+00:00",
   "lead": {
-    "text": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-    "source": "CNBC",
+    "text": "Dingell criticizes Newsom over understanding of politics",
+    "url": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
+    "source": "The Hill",
     "lean": "center",
-    "topic": "business",
-    "sourceNote": "Markets and business news.",
-    "time": "2026-12-20T19:06:43+00:00",
+    "topic": "politics",
+    "sourceNote": "Congressional/policy coverage.",
+    "time": "2026-12-20T22:26:11+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSWU2YnY4UVV3YXluemZWMWtNbWREQWlRREZoYm9uR1R0ZkNJMlhZWUdMeXIxX1lnZFA1YmJYRlZPTkFGQldIX0NnajRZc2xQWFllRmU4cDA0Znk0VXFQY3BKa1lFbWZBQzNvTEludTg4WUhhb2VfWWFWREllcWpnSnNR?oc=5",
-      "source": "Google News World",
-      "lean": "unrated",
-      "topic": "world",
-      "sourceNote": "Aggregated Google News World topic feed.",
-      "time": "2026-12-20T18:41:30+00:00"
+      "text": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
+      "source": "NPR Politics",
+      "lean": "left",
+      "topic": "politics",
+      "sourceNote": "Public radio, nonprofit newsroom.",
+      "time": "2026-12-20T22:23:28+00:00"
     },
     {
-      "text": "Own one of these iPhones? Claim your share of Apple's $250M - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3RTZzJ6TXlJbWEzX3hta1prYkQ3MWtacFk3dnhrWUlkc1pLdzhDWUFUM3dMLS1LQ2ZiN3RWNmlibXBqUmR3RlVacVpiOVg1ZzY1cG9RTThvSVZQTGxXd25DcTEyTjdTTThTTnAwOWN3UUdIemlrTzhzU2Fhck9abXRhWFpnd3pxeTVXaU9JWFhTdTNWZ0UzRl9xbmpxOEFFYzlOQ0QyNkh0dlpaU1c4VXlrMXRsaEZsREtj?oc=5",
+      "text": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "lean": "center",
+      "topic": "world",
+      "sourceNote": "UK public broadcaster.",
+      "time": "2026-12-20T22:19:15+00:00"
+    },
+    {
+      "text": "Steelers vs. Ravens score, live updates: Offense hard to come by as Baltimore, Pittsburgh tie it up 10-10 - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0VGTU8wN1RsLWhWSTdnVFhtRjVWOE1TUXFnX2dZSFZDeDRNOHVObmF5WUtMa0VTdXNMbU0zRkpDcUR0Znc3d2UtZ2dqeGVReHVhWlVIdnVTLTJkVVcySkVTWmc0MS1lUXY3Nmx6ei1TOHhkd01MeWxuOXRMUmxUUlpQLVRydmNCWENJU3J4UUh6aW1lem9GclBOenc3NVJDT0JleERlN3ZYT0lxWmp3Rk1FRnBXSGhuUkFsb013bkg?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T18:40:00+00:00"
+      "time": "2026-12-20T22:10:20+00:00"
+    }
+  ],
+  "col1": [
+    {
+      "text": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today - Space",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T21:58:11+00:00"
+    },
+    {
+      "text": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-20T21:08:29+00:00"
+    },
+    {
+      "text": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-20T20:14:51+00:00"
+    },
+    {
+      "text": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbEZXQmdXTW43R1FrbG9VTlBHejlsZU9maldBS1F3alhRM0ItdVRQSEVWV19TbGYwbUxtY08ycjRheEZKeG5NakdTSkdrNHA3cnVyUTBudldkUFR1bkdJZ0RtMHdVcXZaQ2duTE1xM1FsVXppTlF5MHBRNkFINVJINzd4ZEI2WXlRUUstei0yd2llZw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T18:41:00+00:00"
+    },
+    {
+      "text": "A storm sweeping the country could disrupt Christmas travel - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFp3Uzh2QVpERkt6NG80bzUzcmM0WUE2bWVfT0RxcTQxNmpnSmRqRjZsMnVWTVR0SVhSUnp6dUtOUTlBemxyaHJzT1NVUWs2NFpLbmJlenBDX3cxYlUxYTVRX0ZKdHBfbjgtOGtwVVFaVGR4WkJUZ1VyZGp3azR5WjctTGpjR0hZdUx1TmtSUURKZERORHJLRVRJTWV3ZW8ydDZhdzV6a2VfZw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T18:01:00+00:00"
+    },
+    {
+      "text": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T17:39:54+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "‘Real Housewives of Beverly Hills’ star suffers three-story fall during honeymoon - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdlJlSkNVM3Q2N1VYbE5wWGtESkdwOWY5Qy1abENyWUQtUmgwdE9jS1ZvRm5EUlQzNUZ1azJaaVg5eEl6bmJEYVdWR2p4R0dYczBVOFZGZTZ4ekxWVXpVWWs0OTh2VHJEWTJSdDFlbEFndlVjdDFaWTdzWGlZUEZrZGhPMGowVmladE9Dd092b0tHUlVsMkZiTHF2T2VmV1JUUTdfY3RLVjFMektlbWU1SzRxMXY2VTdUelFOdEtn?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T21:36:59+00:00"
+    },
+    {
+      "text": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-20T20:59:44+00:00"
+    },
+    {
+      "text": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T18:43:18+00:00"
     },
     {
       "text": "Cancer Research Has Been Disrupted Under Trump",
@@ -38,73 +132,6 @@
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
       "time": "2026-12-20T18:38:26+00:00"
-    }
-  ],
-  "col1": [
-    {
-      "text": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T18:31:45+00:00"
-    },
-    {
-      "text": "SNL brings in a ringer to lampoon Lutnick’s Senate testimony - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0hOMnNqR1UyUjlKTWI4dXBCWGNZbUtUeHBKSHVJSHVtTzdzUzFZelEyV0ttdmpRRGUtTGQ4VWNrZWtjMWZhQkQzYmpIcXFOOUVIWXEtSEdyb05GdGxZR1FfbDBxUnFNQWxYdDZYVGVRZTNRT2VtdFJNdzlmVlRwakxmYUg0Y0F2UGlVbDhkdWhRSnM1Ti1sdGdtMXEtYWZxZXpxUUJ0Z1VsSmtiN0dxVURnVmJtTFhsR1hN?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T18:18:18+00:00"
-    },
-    {
-      "text": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-20T17:23:02+00:00"
-    },
-    {
-      "text": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:56:44+00:00"
-    },
-    {
-      "text": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-20T16:34:34+00:00"
-    },
-    {
-      "text": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment - CNN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcFNVSVNrNDY2SXZvZm5Tb21ubmY3YzMxODQySklvVzQzYkNGei1Zbm5Sc1RXZWkzeUZYVHY5cEdhcHdWTEFRMThMQjBocjRyaXNFN2tXZEw0SDNrUDlwZHBfaWZFRHQzMVA3X28wbTdQSDJKaGNzMlV1MDQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:00:09+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-      "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-20T18:31:12+00:00"
     },
     {
       "text": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts - AP News",
@@ -116,51 +143,51 @@
       "time": "2026-12-20T17:57:00+00:00"
     },
     {
-      "text": "Winter storms could hit much of the US ahead of Christmas - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUW4zWS1SbHFfZ1N0MU44dHNHeWh2cGNzTXhXSHB2VGY1d0NYbWxqVzVUTjBsQzJFU3diRVJZaVNfQkhNc3hzUzBlOGlQdTBfTkk0cE0yM2lITC1nVk5YdGpXamJseDdtU2R0S21fNl90dmZnTmNjX05MUmdZSm9vQUZvT3JjalFLeEJXYmZzdk5LUGtSNjFIWnBGcVQ3X1VETWpBaVp1Zi1qZw?oc=5",
+      "text": "Israel’s prime minister condemns anti-government protest that turned violent - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T17:16:00+00:00"
-    },
-    {
-      "text": "10 Ways Science Is Under Siege",
-      "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-20T16:42:46+00:00"
-    },
-    {
-      "text": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmYwWXhPZ3NJTkM4U0IxS3VPTVlkNUdkdzM1U2Z0bEJ0ZnFfejFIQ201aVd1ZGRzZlR1X0VISXhwNk94SWMwY19PWjg4ckY1Ul9jaTBqb1M5MzdzWm5lMXM4ajVZWFlTV1N2dnFuX1VSLVZIR0JmN1hUWWkyZ2JscHBaY3Zyb2wteXlaT004T2JCaU90TjJCdzZfeDBBVmJIdmZhTXJodzV5V3hBcF9ud0hhRdIBuAFBVV95cUxNa21rUnRKLTBxS2FyelVXRzNTWlhyVVVsUUVVSkJEUmFLaWJ2WGtLb25KZ2ZSTmJpQ3U2RklYMWNJSDB2YTQzU1VDMWpLZ1N5YlJOTlZvRjgxOFoyWFhpT2xWX1ZKT25mQXJlQ0syQmJRamtDZDNacFVwY1VFaEY0bjZmNEJpcWlKM3BieE5kczVVcHpoZTBneG54NFhjaXJzdW9NUG5JaFBpTEdJTEo3Q2ViWEtGTW1n?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:11:40+00:00"
-    },
-    {
-      "text": "Rob Sheffield’s 20 Top Albums of 2026 - Rolling Stone",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXJWWkhUVXBTQ1pQTVUxaGZTYmRYM0ZiMVRteGZxV1pleExFUlJzZTF0Yy1iR0xtWVMwWUNkUGU1ell6RlJzR19yYV9pQktMYUQ5S1Z5bnVsQVJ1VGszX01ETmZxUzNTRzBYMHZxY2Item16TjhoRENvNjlOLXZHLUhmWm5ucE1JNDRRRnUxc0dzeFRCN3JR?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:00:00+00:00"
+      "time": "2026-12-20T17:32:00+00:00"
     }
   ],
   "col3": [
     {
-      "text": "Senate approves spy authority while defense bill falls short in final sprint - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyNFlnVjJkOGc1a1NQV2xyZVJfUy1WX3VPblJCN2dFbDNRUDIyMVlhR20zd2pxZklsVGtxLWthR1VYaTJSR2lSRTBOMHBFVEFmN1N2T3hQaWQ0cmdmSElUNXhsV3FWUQ?oc=5",
+      "text": "Panthers rout Bengals 45-20, clinch NFC South - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTThHaHE0NmRhMW94OG9GSEhYQTgwMHlSYzFsOGpTRDJmUXhKU08xd3ZHcUZIMW9Ob3FDdHZsTEZ3N2lZR0xocXM4YWtNbHc3SW1PaDVYVk4xSTVETUpHZUFpc0FFZzZtV1hmSWtMWnp5aDlVZEtqbVJaeTl4R3JTRHBtaldtSUhtZTRFMGVhZGRmN0dsUmJPS01sR2tBc0FjR1FtQV9uV29zZw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T18:30:19+00:00"
+      "time": "2026-12-20T21:23:42+00:00"
+    },
+    {
+      "text": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend - Variety",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeDNrb2k4dVJLMDY2VnNxSTk4WDQ4b2t1akNyZEVNcVBJb0dsaXZBZFdjSEJYWXBfeU1nZmdfZ19Fdk9MRWFQVHJTSmhwSHQ1YVdyQzdqbHQycU1DcUFrOXZTaU1JNEpnT3drVXJ1TndYVnBxQnFRZGttNmMzbVpDNWxtdE9pZFB3cmZYbVRta0tjRmN1TkZudV9Dd3VLcEhXWTRRX0Y0c1Q?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T20:22:00+00:00"
+    },
+    {
+      "text": "What the Protect College Sports Act means for college football: Transfer portal, spending caps, recruiting - 247Sports",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUnp2elFzNzZsRVU0cDlYYU5GWXRFYjY0MmRFMjVqQS03Ty1tVlloRmtUT1RjcHN1S0xUU1lCMG1IU2FndVV6LUpIT1R3YzIxdlZ4dkFZR1dXdU5kLWdZTkp3cEw1MWJNdTh1d0xMQ01qeXZMZzdXYU5naURDYTUwUktfQU43MEI4cng3dkF4czJ3bVFsaWZvcGtOQW54a0xBZHZPcmxhS0x3VzR4SW9BM09FbTkzaWt1VkJDRXlYS3VwRGFvbVE?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T18:41:52+00:00"
+    },
+    {
+      "text": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-20T18:29:42+00:00"
     },
     {
       "text": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
@@ -172,40 +199,13 @@
       "time": "2026-12-20T17:48:15+00:00"
     },
     {
-      "text": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXJwX1poa1JtUnN1OFVEQTRUUWs3UDFuX1VxMFgtTGRxSkM0Z21aa0pqSzlDMmRDWlJnQXREbEhFdXZaZW1VNnJ3MWdILUtTZm1lVkZUeHNOX0hqWUNHX1luNjRHRXNGbDhfR0luQTMyRmRXVFMyVFZ6UXlGek11N21KZjl0clh3anU2UWhpaEY3cWtGQXo5UmwtejlLNFk0enAwT3RKSkxEU0NyLXNtWnVTOEFhOUV3?oc=5",
+      "text": "Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:58:00+00:00"
-    },
-    {
-      "text": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million - Variety",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:38:00+00:00"
-    },
-    {
-      "text": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) - Space",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T16:10:44+00:00"
-    },
-    {
-      "text": "Congress Approves Landmark College Sports Bill, Sending It to Trump - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNThCZF9DQlNvcm00cnVobW14bndfbE5sWFJYQV9ic3h2OXYyYzFTZHVqcTBJTkFtUk5DU2phX2dxd2lzeDJoY1J0VE9ORWw4VlA4VERvck5kNUVOa0EzMFVXbzFGSXE5b2FhMmdDUEp3a1N5Q3dmWTc5UGdUQXNXYUVVTldFQXJsWlFFNA?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-20T15:52:07+00:00"
+      "time": "2026-12-20T17:26:34+00:00"
     }
   ]
 }
