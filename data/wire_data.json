@@ -1,166 +1,90 @@
 {
-  "generated_at": "2026-12-22T06:58:25.506268+00:00",
+  "generated_at": "2026-12-22T14:54:47.686527+00:00",
   "lead": {
-    "text": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "text": "Boston College hockey team suspended after hazing investigation",
+    "url": "https://thehill.com/policy/sports-gaming/6296642-boston-college-hockey-suspended/",
+    "source": "The Hill",
     "lean": "center",
-    "topic": "world",
-    "sourceNote": "UK public broadcaster.",
-    "time": "2026-12-22T06:54:51+00:00",
+    "topic": "politics",
+    "sourceNote": "Congressional/policy coverage.",
+    "time": "2026-12-22T14:51:54+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
+      "text": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
       "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-22T06:06:03+00:00"
+      "time": "2026-12-22T14:50:31+00:00"
     },
     {
-      "text": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "text": "Hegseth Summoned to Testify Before Senate Panel in January",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T14:47:00+00:00"
+    },
+    {
+      "text": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-22T06:00:01+00:00"
-    },
-    {
-      "text": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "source": "CNBC",
-      "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-22T05:53:00+00:00"
+      "time": "2026-12-22T14:38:33+00:00"
     }
   ],
   "col1": [
     {
-      "text": "House Unanimously Votes to Tighten Chip Export Restrictions",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "text": "What to Know About the Mysterious New MERS Cases in China",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T05:42:29+00:00"
+      "time": "2026-12-22T14:28:54+00:00"
     },
     {
-      "text": "Monday Night Football: Tommy DeVito, Patriots pull out dramatic 23-20 win over Chiefs - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmRISkt6b3FKMFktMDk2NXlod0tKRWxXaExDLVBVY2JwWjY1SE1vVTUxX3diUy1wakQyZWFjSXRhOVRRQ3MxRUdRaFNHYkJRNWs5SGN0cVhTSDZyUDdHZC1CVUM1dnlmSEkzdlp6bkdiczJzMTQwc1haSXdSOHZyRFdrblRncFAzVHg2bW1RV3JWd1VEOGRwcTM5SUxEZ21zVUJuYW1uQ29nMjlxUm1NQ0FwcG1ia2JhVktMaDZ6YXBma3BVdEkzbm92bTMzOHVKb3piOVlodG5fX3V3bUE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T04:39:37+00:00"
-    },
-    {
-      "text": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGVEdlVWV25RVWc0YWlPd3pRa2Y5eFZLZ3Z3WHlpblFRYzBXNGlBRkwxSnFEaWd5RG5pUEtGN0c0U3ZhU3MtWWtzdV9zVlFyVHF0cHNNT25BamJyMGFMTFVWT0RnYzNmLWJVX2wyOEhSRG93U1F4eFJoUG54TUJMS3dESTJ5ZHdfV3h4ZUpKR1ZoeVo3VExlblliTjAyTEFJZ0k1YTYzM3N1YnJvNGcyenY0YjllMlZ3Z010R19fWW94aU16X2pVdWMwM2pEeE94aTNj?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T03:53:34+00:00"
-    },
-    {
-      "text": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbW1TQ1NzNmpqRUR6d2hmdVZIakpHZmVINmdUMzV5dEdLUFM4WHhtTXpQVFZTUE1hVUowQWlSaHdmdDZUcDJjblZsSWVUMDB4MFRFNW1oRFM1QmM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T03:30:59+00:00"
-    },
-    {
-      "text": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’ - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFBBQkRQLXZqYUhCcW9NbW1jMVpDcDhUUUZwZDVSV3I3S3BOZkxpemxzR0g3R2psQnpHdU9pZmNIMS0wOG1WdUxTODF4ZHNlM1lvYXpBUkVrZzVGRXk5Y25QbE9MYVY3eEZxNDhKZ1JuUFpjVEcwbWhaNEljQVd1UFFjMndMVlduNXJQaU1hUjFvZktRVXJEUUU5dUw4NTVTU3JQQy1rd0ZqRVk2ckVDcWtqMXQ0MzJqWWlWNWN5ZEtVZHNGQXNHZg?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T02:30:00+00:00"
-    },
-    {
-      "text": "Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajJ1NmV2TzFYdDRlNmRBdllXSGFUVnZiSklrcXI0cm92aEJfcVBqNDVBQWdzUkZtVjRiVWVmUGQzdHdSWVBqd1EtV3RYbmZwWXVVUUI4MXlLSWZIMHlmcktoMnRreWx2T25PSUhOSWVrNHJpazMxVWozSFZRMDdNR0FRLXpUNTBQUHRHV3Z2WjJkbW0xZUJsNTdNUWtfWXpVVlc5SVB2Qm5OTUxjaUE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T01:08:00+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "NASA chief urges Space Force protection amid ‘threatening assets’ - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGJhWmJjb3RzVFdOZVdKblRXVk0td29udTVmUmJvVXdkTzRzNzA1VGJJZE4zMUZ1azRBQlZfcFc2NldWMW5Bek9zWWpsRXdJTnFwWVJrRDUyX0Q0OUdJZG5HU2V5N0RwSnVqSUZTUEVjYnc1aXNNalNpbk50TnVzeDZXdGVJVWFUWFk2ZS1sM2NucWJJVTJ1OTZTelc5cTRPRmJZVHRGTXbSAa4BQVVfeXFMTXZpSlhjSTdYSGFvazdrUDd1Z0ppM1FRb3huV1YwWWtCVGV3eXVmdFhhMFBvNDBzZnM2UTM2ai1vSVlhZnAtS2R4dFRSRkRUUW5IencxaVZfR2hKRWNQOV9veHJpUWlleWozTzhTb1g2bVI4SHhZeXlrNFA5bWdyZWlmdmQwQURNc2dYRmZXSTBWTVRobDNGZjZvNlYwWUZLTEUxMHprMHRna1VUXzZ3?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T05:09:23+00:00"
-    },
-    {
-      "text": "Boston College men’s hockey team suspended for two weeks following report of fall hazing incident - The Boston Globe",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeENmZzBVYTNldWNIcGtJN1Y5OG54a0FyMHFuUkdxWTZHcXZNN2tHa0pEVDdYRmJlbGxTa2diZzFWeWNmY0hGV2JHYTRzNXpCX285UnE3VWlHTGNDdjZnb3ctNTVaMndPV1RMMnZrZ0RmLTVtT0ttb1NIY0FnWENhc0U2NTF2aG9XMXN3?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T04:26:24+00:00"
-    },
-    {
-      "text": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T03:45:00+00:00"
-    },
-    {
-      "text": "Richard Portnow, Prolific Character Actor Seen on ‘The Sopranos,’ Dies at 79 - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTGJjQTBOOUd5djVaUkxYck4tQ3M1XzdZeDJBa1ZlSTF4cEJkUzlGSEdDcWhaSDRfUHhCS3p5dU80ZDYzOW95QktYT0JYUlBPSXd6UGRuMTk2d3NJYlBxWWlaMlhYVkRHX0ZaN25TbE5SYUw2ZVdON0VlTDRZOGFfYzlZVWlfRzdoWUMxZWdKbmVFTDVRb3cwZFdaVUxaMTFp?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T02:59:42+00:00"
-    },
-    {
-      "text": "US House unanimously passes export-control bill in emphatic rebuke to Trump - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlk1UjJVWnI2VFg3NFBJbllmOEVHVTJuNHE1a3lZOU1XRWlQTGVmdFFheE94Q0ZoZGY1QzlXYVBPMjNhTEo2ZHlKeGR4V1g5NGJDdjNoZ25EVnFnakl0XzJ1ei02dTg5enJzenI4bnBRTXJjbkt0OWFPS1hXWmFzVFhXZll0UQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T02:05:00+00:00"
-    },
-    {
-      "text": "‘They’re Here’ and the Year the People of Minneapolis Saved America",
-      "url": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
+      "text": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T01:00:52+00:00"
-    }
-  ],
-  "col3": [
+      "time": "2026-12-22T14:13:49+00:00"
+    },
     {
-      "text": "Steelers make QB change, swap injured Mason Rudolph for Will Howard - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGl4c1M1amRHa3lWLWxiOUswOGl2a2tidGhTMl9na3dVNFVnR0VFcnRwSXVTN1k5Z2M3WElKNkpra0lzd1lQX0RaSnE5Z1NnOWtJa01wc0JXM3gwZzJ5RWhpZ1F2cXp5S1N0N0JCbUdLTW5zbGVLRmhVeXAtcmhMSkY1SU1BX2hkaUJLR1VpOVRvZk1hQjloT3JsS25qblFoUWtuQm92T3Bma0Fva3hveFFJQlNvUFU?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire",
+      "url": "https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T04:53:00+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T13:44:59+00:00"
+    },
+    {
+      "text": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T13:04:17+00:00"
+    },
+    {
+      "text": "NYT Reporter on Working With Cornell Students Covering Rape Allegations",
+      "url": "https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T12:32:34+00:00"
     },
     {
       "text": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport - AP News",
@@ -169,43 +93,119 @@
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T04:24:00+00:00"
-    },
+      "time": "2026-12-22T11:37:00+00:00"
+    }
+  ],
+  "col2": [
     {
-      "text": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+      "text": "PFT’s Week 16 2026 NFL power rankings - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORDYwZXJpZ0dGWVM0dlFGWkx6dGFKVjlDVTFzUjg4RUpvWU1nYjRpX1pjX1JobGNJWmRlbkdBYTlUajNuRVFQTm5sSnlaUmNraWtONzB1S200Uk96S0lNMHJoVURKRWg1TXMzSndIZ0lSX1RLWGpjM0ZlNmZPOTUwa3dfTTd2dmEzVWlPNjNvOXFEVXhzSW5BVkRaWmExb0k?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T03:36:05+00:00"
+      "time": "2026-12-22T14:17:54+00:00"
     },
     {
-      "text": "Joanne Young tells court being raped by husband and strangers has left her ‘broken’ - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlZkRHNNYk1DeHJlUFFzeERwbE5sRlBfU0dMRlZhQ3Izb2U0Z1ZMQ0ptWWxEQnNSTU5oTXZmY3J3TlotWkdIRmN0Sks5NkVrMFhENG1jOFoxTDJndmt2WVl3MGt5M1VnYlFUTEY4Mi1Cc1hEbkVaVmRZY29VaGg2cWRrUG9uVXE5VWllMG95bkZET1ZzWU5pZVdyZU8?oc=5",
+      "text": "Tens of thousands without power as winter storms threaten year’s busiest travel day - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1p5TFJMdnk5SFhBdVVzdGxTWnNxaE41RS1vWEc1SW01SmYzSWFOV2xqUktFMzF3UzhMTW9taFdibTBMeUQ5RGkyWXgzcDBjUHFVaGJTR1dwbzVGZVI4MllmQjl4dDRFSGthaWNINVVsbzd5a1ZGV1RtMWtjZEpUMTI1Qm1CTUxlSnczOWhSblVlWFE4dGlUMFhySG1mSGpoUXp1ekRQN0RzcDdDenc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T02:30:00+00:00"
+      "time": "2026-12-22T14:03:16+00:00"
     },
     {
-      "text": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-      "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+      "text": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T13:29:00+00:00"
+    },
+    {
+      "text": "The Arc browser is dead. It’s also everywhere - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcTFlUUpyY3lZaFBFbi13WXJ1aTJzSzFtMFV1bl9mV19EbTlfcHUybmFjaHp4RXA5a2VwMVZRUnItUUVva1RNTjFIVWxZUm43UGJ6UXhqMVRnMUNFRTN4cC1WSDdyZkN1MzdoOExDc1Q1amxSVk1wRUUwODR2WkRObmRQQnY?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "text": "Americans went all-in on holiday shopping this year - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkVGQlRaNHlKLTRYSWktYkFkVGQ0eGNmV2dUa2RLZk1lWXUtYXZMWjUxa3k4NmVMMnRCeXpJWFNoeWFfdUFvbWVSRTJHbTFuMHRGQ0YxN1l2UjR2ZGhXNnBNSkJZRzk3VmdHMXQ0cGFIc1BzOFRPaUpVak5YVnZSSmN2SWxoQzZnNEQwQ0dIVGlHLVFZOUZ4V1Q1Ym96ZlpUY0E?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T12:01:38+00:00"
+    },
+    {
+      "text": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+      "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T01:26:43+00:00"
-    },
+      "time": "2026-12-22T11:34:54+00:00"
+    }
+  ],
+  "col3": [
     {
-      "text": "They Warned Other Immigrants About ICE. Then They Were Detained.",
-      "url": "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html",
+      "text": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T01:00:22+00:00"
+      "time": "2026-12-22T14:14:40+00:00"
+    },
+    {
+      "text": "China reports first MERS virus cases in over a decade - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3dJZVBCZXNGRzdXVVl1UGdFdUw3bmRwRkV0dWhUbWctak9rMm9iakRrb0RwajdRMlYxZ2x3VFFBaFd6Yk1EdC1IYVVTTXFjSnc3S0J0ZTgxTW9nTC1Dblo2RE4td2ZVRjNvbDlyS3Y2b25URFY5a2ItNzJNNE9wai14MFJIX2JhWGt4N19GcmpHREE4amVRWGIzel9RUQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T14:02:41+00:00"
+    },
+    {
+      "text": "Xbox Live is down as frustrated gamers not able to sign in just days before Christmas - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM2JzUWxCMWdPaVhIX3JlbkRIQTQ5RWhXeXdnenhRMThjN0o4dEZSaFNkVkxnYnJhRW9lUTV2V1dEYXdpR0czUDI4YUc3N2hsaXAwbDY0R1F5OTl3Snh4Y1ZuQ19lZmRBYmNINHAyWUlQcWQxeC12Qmd1QjdOejZXbVpEQ0tETnR6d0RheUgxcEpwaXljMmxEbDcwTFE1bFlvTnV1NTdIcEczNEpyYTJUUWJoN19FenliVVRQU3NEbnZGV0NRRHhkeDRMOWtDdjRmbmdWZA?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T13:27:00+00:00"
+    },
+    {
+      "text": "'Tripledemic' of 3 surging viruses may complicate the holidays - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUh0NzZTNnJhRVR2UmtqSUlKMHozV3pua19PMC1HZUduenZDdmlfcTdTZFJhZ01qNEh3RzJyOUk2Z2hHbU9mZTlkYnFSa0puQ0pUUjRLcHpaOHFHRjA1WFZUT2xFYUFYOTZSNHJhdlowd2hyM1NQMlN5aGttbGFaWDYxdVNvWm14ZGN0dUFzcnpYNzJXMTdjc3N0ZmFqZkFVMENJ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T12:33:00+00:00"
+    },
+    {
+      "text": "War Stories",
+      "url": "https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T11:39:51+00:00"
+    },
+    {
+      "text": "Tim Benz: Will Howard saved Mike McCarthy before taking a snap. Now, who’s gonna save Howard? - TribLIVE.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlU5QmlJYU9CSDBrSEN2Y0hoaFBUamYtd19YVFpwNDdsWEE4Z1QwVjREZXZUYU9YMTVQSkNpbllLZ2d6NG91aFR0a1BPV013UF9kOFFJb0dITGY3dGdGMjNCY0w0SU0zenl5clVLNW9WVjdsY1ZKWVdBX0xDNmpSQVk3eVR5VkpVeWZkQ3VuanhpS19WMS1rV29NNld0U296eHBLUmZsc1VzTzV6RlVnNUhySnFZMXdZ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T11:10:38+00:00"
     }
   ]
 }
