@@ -1,54 +1,81 @@
 {
-  "generated_at": "2026-12-22T20:45:49.004155+00:00",
+  "generated_at": "2026-12-23T01:12:49.813884+00:00",
   "lead": {
-    "text": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-    "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-    "source": "NYT",
-    "lean": "left",
-    "topic": "top",
-    "sourceNote": "New York Times homepage feed, long-running and stable.",
-    "time": "2026-12-22T20:44:01+00:00",
+    "text": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "lean": "center",
+    "topic": "world",
+    "sourceNote": "UK public broadcaster.",
+    "time": "2026-12-23T01:08:35+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "text": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-23T01:03:49+00:00"
+    },
+    {
+      "text": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+      "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-23T00:50:04+00:00"
+    },
+    {
+      "text": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
       "source": "CNBC",
       "lean": "center",
       "topic": "business",
       "sourceNote": "Markets and business news.",
-      "time": "2026-12-22T20:43:48+00:00"
-    },
-    {
-      "text": "What to Know About the Anti-Government Protests in Israel",
-      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T20:41:36+00:00"
-    },
-    {
-      "text": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T20:31:36+00:00"
+      "time": "2026-12-23T00:44:50+00:00"
     }
   ],
   "col1": [
     {
-      "text": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
-      "url": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
+      "text": "William Kennedy: An Appreciation",
+      "url": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T20:17:49+00:00"
+      "time": "2026-12-23T00:14:22+00:00"
+    },
+    {
+      "text": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T23:21:32+00:00"
+    },
+    {
+      "text": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdENPTl90aDNrSFN0S0ZUVnhTVC10bjlac2JyUEIteGl4dzVQZFF6Nm0wTFgtYkVpYlF3S1h0Ny1OZTVudUpobEdwdmx3SjRWTkpUR3FRS0lxeWh2V29WakJ3VGRvdDJ3QVVrQWhXRFVMbG1wZjZLNzhDVXZDdUNSV2hVTTJCaEdaTnh2bg?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T23:07:00+00:00"
+    },
+    {
+      "text": "Stock Market News, Dec. 22, 2026: Dow ends flat, S&P 500 and Nasdaq snap 4-day win streaks as chip stocks come under pressure after Congress passes AI chip export controls - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONUlhYkZSYklOaUFZQ0JFakpFR296Y3MzQk5qVHZydEg0UkJBNHZWREdxNTZ1dlhnakN0RlYwOUluN0xYQ1c5eXlqc0ZnTzlveGYtZ05tR1Y1Wk5ING1XSTRDTml4OWZ2YUVTb2h4VFVrM2hQSFBTQXo5My1SaWRsaU1oSnd5OUFMbkplbm5nMEJnNS1zYlhseFBnTWlUajdUYVdlWFJGbGtEcjdCeHhSaXF0cnVfVlh3ZzFBdXZLSQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T22:52:00+00:00"
     },
     {
       "text": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
@@ -57,155 +84,128 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T19:53:19+00:00"
+      "time": "2026-12-22T21:33:57+00:00"
     },
     {
-      "text": "Live-action Legend of Zelda gets first trailer - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTNiSnhRQTFBNnQwR3FtNndYQ25fUkZTUkZ0SnctMjg3M1JseGNfWEVpQWtSUzZWV3QzNEpRUk1QaUpJYkotWHQ4dVZHUTBFcEtNNHgxS1phQWk3YVRfb29Kb1NFRFdzSWRGV3ZVUWo4SkFjVGRWZ1FZMDZDQUg0Ukx2VEFONWNGWGR2ZlZiWHY?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:30:18+00:00"
-    },
-    {
-      "text": "Roxane Gay Defends The Rumpus Against Accusations of A.I.",
-      "url": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
+      "text": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T19:21:23+00:00"
-    },
-    {
-      "text": "U.S. ramps up military activity near Cuba as tensions with Havana escalate - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RVkdKYWg0eTZDcVk0U3l2YmF3OG1TOUI4NDJBWC1WSUJvSjBlTDc3Q2dnVVJtc0NQNFBhN3hWek9lQ0RDTHA3X2QyakNSY2FTVWpSLW44NXk3OVNMdW1LcF95SURZUFlnQ19scEhremdnS0c4RXhMemFoV1BHUQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T18:48:35+00:00"
-    },
-    {
-      "text": "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter",
-      "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T18:22:01+00:00"
+      "time": "2026-12-22T21:05:33+00:00"
     }
   ],
   "col2": [
     {
-      "text": "The 26 Coolest Scientific Achievements of 2026",
-      "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T20:09:39+00:00"
-    },
-    {
-      "text": "The CDC says it will reverse the spread of measles. Here’s how. - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWpwUGVaVTNkbGJHanY0TGFyYlg3dTlwRHNQZ0VqVnJ5dkFiQ1lBU09URlowOW5jLS05UVNDdjhLVWx2T3hDRmxDeHltcEZZdTQ5ZmhsemgxQ2lNdEhLSkItNFZxMzRxal9McDNPUGlILXJjZzVncV9UQ2RQeHczc2x4N01FRTJOVmthY3ZwYXd6VkU3SFRnVnV2NjAyNnd1clE?oc=5",
+      "text": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXA2cXJ0LUFHWWRaM2diRWJ6d0w5czNQVHpMaWd1NGFDc0ltNzNfSV9VMVN0d01zS3hIempyNjVNYkwyU1l6T1JFVi1xemM2U29mQTJ5T215cUdGZmVEU2szd0VpODZuQ0FZdmhVSnNMRTNFXzhyNFB4YWNKX1FNcjB3SXl4dEx5OVcyUER2QQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:37:07+00:00"
+      "time": "2026-12-22T23:46:00+00:00"
     },
     {
-      "text": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T19:28:04+00:00"
-    },
-    {
-      "text": "Severe storms threaten to snarl holiday travel as Seattle faces lingering power outages - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUhnZnk0V1BiN1hpSGk5blZkdEswcjRpRXlzdVNPMTVPUHNXR28zOExNREpUcU9iRzdHR1lCekMtQlpDMnV2R1VoTW1jWmVESlhfSjZxRjdVeEZ3NmFOLV94SmQtYUF3Mm1KZi1udDY4QnBiMHZJZjEzcVhOTWRhX08zbTJfeERWTW5wcHZhXzVaZ0lzdzBDSFVXLU8tcTJCTXkyWg?oc=5",
+      "text": "NASA schedules emergency spacewalks for space station due to thermal issue - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:19:00+00:00"
+      "time": "2026-12-22T23:14:44+00:00"
     },
     {
-      "text": "NFL Playoff Picture 2026: Bills, 49ers can clinch No. 1 seeds in Week 16 - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWthZ3ExaDFUYXN5dURpZksyOHhKMWJsZ2ZnMTNFVFZsWk1LSjV5b0ZMNVo3NWtYQ1VINzV5MTJGc19MWVE4VVBxRWZ6NW9Nd3hiRVlVRENqX0lWd0U0N09pa0JWdFdnNWp3bFU3VTd6TTRLcGNDeUVmTmVKOG1CZVhwWDBUbkpLdjAxdnZ3R3NDZTQ4UGFGTk1jdjd6SG5jMndLdktKQnktY0QzV1BsZjVvSy1oRWI4OTJoNXpKa2pTSEZuNE5ESU1iZw?oc=5",
+      "text": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T18:45:33+00:00"
+      "time": "2026-12-22T23:02:00+00:00"
     },
     {
-      "text": "Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti",
-      "url": "https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html",
+      "text": "Bam Margera arrested in Florida - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQVJ4RDFralFIbms0dGpjSmFzZHl0WVRsSlZtME5hRzQyMl9GRkZoTTl2QWRLMWlPcng0OGdJSjI3VWVMNnB1TG15QVNzRktBZ2t4UW5MWjZkMGRDejE3QTV5OUpMVVZKQzA0YU9HOGTSAXZBVV95cUxNaGFDdWlxcDFhbTJET2lsa0FFUGttdlRtRXF6X096SEJ3UTFaZF9qNXFMdXBYVjBBT2tmSWtQMnlfWHRHUVJnWlZhUjJBelo1X1g0VzlfamlyTFJXUUxycmRRNk9KcVpsNEwtc2ljTTFCb1NkSXdn?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T22:15:06+00:00"
+    },
+    {
+      "text": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T21:15:11+00:00"
+    },
+    {
+      "text": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T18:15:59+00:00"
+      "time": "2026-12-22T21:00:05+00:00"
     }
   ],
   "col3": [
     {
-      "text": "The Chaos of Amazon Is Staring Right at Us",
-      "url": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "text": "After abrupt Nike-Kevin Durant split, what is Futures Basketball and what happens next? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1BjZlF1MXZZMVJJQU52YlI3dzBadlUtN3VoazZ5bTcwaEZYaTc1NktST2twd3BJeDg2UGw4Vkh1XzlrQ0oxdU82MUFkeklfRkYybFBNcGR1bGVuajZoWFRBbTdRTC15UGI4c2FGRHJEOTBfZzhJNk5qSGNyTXo0cXlRbGpnWkVzMlFBeXFFbER2cG1lX09mQ0FIWQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T23:36:26+00:00"
+    },
+    {
+      "text": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T20:01:47+00:00"
+      "time": "2026-12-22T23:13:08+00:00"
     },
     {
-      "text": "Xbox is down, stopping users from signing in and playing games - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2hBWkZxRVE4YnZRanJhWl94LTYtVVNxd2JmaTFSMGtRVllPalByTUxZbU1IRzVpS2pTNlRPLU9Wci1ZY0psbEVXN2tkVHJsYWMxWTBOZ1pGZlZfLXE5NzRoN3Q5NW5RMjRWc3ZPQU9GODNFSl8yODdwQ01iZ1JWTg?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:33:44+00:00"
-    },
-    {
-      "text": "'Tripledemic' of COVID-19, flu, RSV surges amid holiday season - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWVY4NFR4M0Q1eEZnZExjeG83NndlNGtqOFFtMEwtZTRGUlROVWgzWnFQbFhsOU5fYzd2V09oLVpiTXBweDNoU1lxckFTU1p3Y1BhMDhpVERsT1pLaEVwZThyMlo1STB3VEk0eXVvUGRBTGM2SlN4TTVUNjI1dGlPWGZHUEFnak1aZjhQbG4xcHQ4Z20xQk9UQ21n0gGfAUFVX3lxTE0zZkhrRXBiOFJhVTdyOUltSUoybjhSZ0hLWU1Qc21EUExBS2ZXOHM3Zm03UXlEcnJ5TU51N1BYU0RteXJ4TUdGR0JRa2JQMm9VYU8yRkdwbGtBX3lIdHAzLVlhUmIteVFTSlkyNGRXcUJ2WWN5a3VSLXFPQVNMeVhVOFFnMi1abVlQRTA3V19vREQ5VkFJV1lKNTF6SDlBVQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:22:40+00:00"
-    },
-    {
-      "text": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T19:01:37+00:00"
-    },
-    {
-      "text": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+      "text": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-22T18:31:08+00:00"
+      "time": "2026-12-22T22:56:56+00:00"
     },
     {
-      "text": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut - Variety",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVEZDeVhuY05TS0xFbWtHR01DUDFkMDdnSHAzdFRFN0VzZV84Z2pJRkp4TjQySDg3cjVGTVlobGZKTXNObzdZVVRMb1drTUtGeWwxLUhYVnpfSUdIWFQtX0VpU2llbms0MkRtemJiZ2k5eldDT01iM1MtUWxBUnpIMFBTN210cDQ4ekpvQlJ5U2hCcUx3WEJ5aVloLXJQeGxrcmNYeGI2R1VEQkU?oc=5",
+      "text": "What Medieval Monks Can Teach Us About A.I.",
+      "url": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-22T21:43:49+00:00"
+    },
+    {
+      "text": "US plan to ‘erase’ a layer of public land management leads to widespread alarm - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW0tM3hhV1lYX0lDbzBlYlY1OHdfckJ4UExiX1h0QlFaVnc5ejlHNWRoVWFQWjVnUFR1bFM2NmFlV2RudXh6UWhVLUNrTVUxblpKc29MTW1Bc09OVlRGOXFWS2NEWElGWTJ0RG9uT3RMQV8xNHl1c0ZSOW5mZF9lejdB?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-22T18:06:00+00:00"
+      "time": "2026-12-22T21:15:00+00:00"
+    },
+    {
+      "text": "SpaceX to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch live - Space",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BFVXA4VkoxNUJXcWswdXhwcTNFZ2Y1bUVTbS13djBXd2hZcWZfQjlFZTEyTjBHbjBhVWQ0MVNkVXZqZzA1dUVySVY3RG8tNEtZdk1JSW9WdFJndlRPbHJyT2hlVzVub2NwQU1QM1JoTVAxaGFqcWpqcmhSb2dJQ0hndGdhMXJZZDRhSldldjVkTXBOYTdlU1hKeDFnWjNtV0hLZC1FaDlzaTdHVGJqREUwbGJ3Nk9IVzB3QmppZWpBMHlCVElJSg?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-22T20:45:15+00:00"
     }
   ]
 }
