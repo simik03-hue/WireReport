@@ -1,46 +1,91 @@
 {
-  "generated_at": "2026-12-24T15:01:21.358051+00:00",
+  "generated_at": "2026-12-24T20:40:59.255291+00:00",
   "lead": {
-    "text": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-    "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html",
-    "source": "CNBC",
+    "text": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
+    "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
+    "source": "The Hill",
     "lean": "center",
-    "topic": "business",
-    "sourceNote": "Markets and business news.",
-    "time": "2026-12-24T14:55:49+00:00",
+    "topic": "politics",
+    "sourceNote": "Congressional/policy coverage.",
+    "time": "2026-12-24T20:26:50+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "source": "CNBC",
+      "text": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
+      "url": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
+      "source": "The Hill",
       "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-24T14:54:43+00:00"
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2026-12-24T20:12:06+00:00"
     },
     {
-      "text": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "lean": "center",
-      "topic": "world",
-      "sourceNote": "UK public broadcaster.",
-      "time": "2026-12-24T14:53:43+00:00"
+      "text": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+      "url": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-24T20:09:50+00:00"
     },
     {
-      "text": "Business is booming in the year-round Christmas town",
-      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "source": "CNBC",
+      "text": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer's diagnosis",
+      "url": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/",
+      "source": "The Hill",
       "lean": "center",
-      "topic": "business",
-      "sourceNote": "Markets and business news.",
-      "time": "2026-12-24T14:45:10+00:00"
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2026-12-24T20:04:46+00:00"
     }
   ],
   "col1": [
+    {
+      "text": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T20:00:30+00:00"
+    },
+    {
+      "text": "Flights resume at NYC and NJ airports as holiday travelers slog through storm - Gothamist",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUEpFRGw1RlFqZzV0Wi1HZzZHMHFVZVRtY0ZWbDJzSzFWTlAtT3JSOE5uMk5MbFZ5Smlfb0VSRy1BUnVLM1NLc0RDVHhYWDA2Zk5JZTlvREwyQzQyS0pKQTVXZFlCTGxtMlFVZWZEVENQR1YxdDZoUzVhNUw1SnpUeXF0VzJkU1R1V2UydjFlQnV1aThuOS0wVTFIVVV0Q0FyZHdlaFF4WTI2dFVXY0g2cEhn?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T19:18:45+00:00"
+    },
+    {
+      "text": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-24T18:49:25+00:00"
+    },
+    {
+      "text": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-24T18:10:23+00:00"
+    },
+    {
+      "text": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T17:36:00+00:00"
+    },
     {
       "text": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
       "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
@@ -48,111 +93,75 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T14:17:19+00:00"
-    },
-    {
-      "text": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-      "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T14:02:37+00:00"
-    },
-    {
-      "text": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961 - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:34:00+00:00"
-    },
-    {
-      "text": "What 2026 taught me about doing more with less - Ars Technica",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBLZzNVRmJuMHd2OHFZd042WE1Ed2s2S0lSaFdIWU52cVNRMGwzSlVSRW4tVVlqVkE4dG1HTmpqRV9vOU1iSUpkVGFZUllmWVJPbzVyYWs3bzgzWmFTblBPZmlaOVB4TTJfSTZkNHNlLW5RTERLdDI3ZGdXNW1jNUY0X3hCblRqbTBaajJmUHQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:00:41+00:00"
-    },
-    {
-      "text": "Supermoon and Christmas Eve: photos of the day – Thursday - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUVhLUY1Y3JLWkJTeV9vLVNoUm1wREJIb1F1Sk5RTV9RWENlS2hPR1JjdVZHWmpNWU15c0c4bEtlX0p0Rk5sRU9wUVhtZHBQVlFSUUN6Nmk0MHRjdHJHZ1pOendwUmx5VFgwWG44aVJlTlRZalZKQVB5eGJSTFlzblJ0WEpRbmZnX3FRSGF5ZzlTY2JIdzJoc1JiSWlyZ2xRWnV6LXpKMjVrdmc?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T12:31:00+00:00"
-    },
-    {
-      "text": "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown - NBC News",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWVhZc1RuTnpiY0JNMlE0eFFfalM4XzRTcXE4M2xOb2p3Qm9HbGtOQWJmQ0wzUDZhbTFtX1VYWnIteUtDQmM0UVhrTVV5dkxGLXNCVkdZVjMyRzlVR0lqb1luYUVXc19nVFNwNWpxOXI4X2ZNMkZzbmt4TmF5YzVVSGdfeklvbExaazhwVWdrbXB2aWt3V1ctVnBiV2d1Z1pIRm1rTnhTQXFvVm1XQTVXWXd0RUM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T12:06:37+00:00"
+      "time": "2026-12-24T16:07:20+00:00"
     }
   ],
   "col2": [
     {
-      "text": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T14:15:19+00:00"
-    },
-    {
-      "text": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV1l2VEdPTDdHOTM1UGk0TUVyVjdqaUtLeFptTXpNRnVpeUUtMUtna3ByWG9VNjBlT1Z6ck9LeEFTOTFKdmUzaGdHTFRIcVZhU3J2X1VkU1VjLWJqWFNUU1JzZWRHVGlVQmRFTFhlOFJxcW84ZlZWRXNaeEpVUVpGeUVsMDlfTE5BUlRydXFlQ2RWazhJd09jVFFiaFA5MVpOQTRJNS1naVhULUNSODJ5MUx30gG3AUFVX3lxTE5MVmdVZUhSOVpzUEltbzlXaDBRSVFsSlkyZDRtdDZpMkVnY2pjcUlBS3NzVTFCbmZkYndXdElOb1RxbGNUNW5hRTEwcWpFU2tEZUExcm1xMlQ2aWpkY0wyMW1DMUR2eFpVUjR1ZlZndmk0OS1NYnA3eFVaTEE5Vk5CUU1yU3AzNzM5ZnVUOFRteHJVNDYydkhfVVRIVnJUTllhdzV2WFV2V0taN0tFUHRDSGUwMGozaw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:57:21+00:00"
-    },
-    {
-      "text": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:30:34+00:00"
-    },
-    {
-      "text": "Bleacher Report's Expert Week 16 2026 NFL Picks - Bleacher Report",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNS1xX1ZCT0xSa0FadDdCTHJDUzdudk83VE0ybnQxZ05UcFU5NUtjWXlvd0RaaE5WUzdIRUFTekZjckg3dmpWdU1sUnhvS2dBYW9QTjlQMHA5LW9xSVY0NG9YcVoyVXRQVGd6dlpxLXJzWmc0X0MwNzNSU1duVEgxZ2RPRWZWT3pBaG5vczlCSkY5aDNJLXc?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T12:53:24+00:00"
-    },
-    {
-      "text": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
-      "url": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+      "text": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
+      "url": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T12:30:41+00:00"
+      "time": "2026-12-24T19:34:06+00:00"
     },
     {
-      "text": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzk0Mnpsby1EZF9Gb0p4cWIya0M0UTB0eUtKSXJKVkxfeEVPeGM4c2JzWW9NbUh6aHg1N3NPMWJENjVLU2lVdHpsbHd6cjN1X2t6OGRNQnJ2UnJfcTAyUGtoTTVoOTZvT3RIN0J6OXVVQUtXWjM4Xy1EUy0wQjZUa2ZhMVdBSVlqLUNEMUhia3JMVGpJdEx3bEZIZw?oc=5",
+      "text": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+      "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-24T18:57:24+00:00"
+    },
+    {
+      "text": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
+      "url": "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-24T18:45:56+00:00"
+    },
+    {
+      "text": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRk5zRmcwWUMxNG9aWC10aGY3ZzVGcFFPYWhmOThhdWJPSG1uaTRNZzByMXRLQWFXNXNNcnpJUWRueW9qVFpvSHVSaU5PbUc2eEt3TkdPcjR3M1dXX1RkRHJJcFhPTnN2WG9reVZTUEhxMFBmQlJueXZ4QlRNQ1hwSmV2YTBhNGpy?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T12:00:00+00:00"
+      "time": "2026-12-24T17:54:25+00:00"
+    },
+    {
+      "text": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T17:18:00+00:00"
+    },
+    {
+      "text": "Bucky Irving deletes retirement post, says things are improving - NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFFPNEVJY1htemNCd2R6X0RMUVQwTnhzRjZNOF9pRWxWSGF6ZDVxTmt5ZkVOZ3RnZWthczVxbE9Kc2wxOUttX0tPY3V3QWtQYlkwbGQ1eldCejIxTm9ULXhjd2NWcl9FX21xNFFVRmRzeXY5N3NaUVFoUTVVS0J4RXFhS2FaNTgwS2FhM3pJWDVmYXhGYUNEemo4VjlzRFBUeW4zakdKNDlndHFGZWx0bUt6akRBb2hGNDllUy0td3FLUQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T15:50:35+00:00"
     }
   ],
   "col3": [
+    {
+      "text": "4th King County measles case, disease could be ‘spreading unrecognized’ - The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkZBSk45bW84NUQyTDRXME5zQ0hVYVlZZEdWblJRenRya0FaM1BHUUo2Z0NTblUtRF9kdDFXSDh5cm1wdHJBOWhfTnRobFd5M0hjVFozZkM1YXl4Wkhod3B0SnQtXzZJMlV1N09ZbWJTclJsN1VKV3VyMVg4VWViMmxWRlZmZHBTNDlfNUhGOURvRUV2MzBXSGt5MHBnNFJHdkt0TzJBcTFVa2Z1RVFaazJ1cE8xcmd4Y0E?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-24T19:19:36+00:00"
+    },
     {
       "text": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
       "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
@@ -160,52 +169,43 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T14:03:22+00:00"
+      "time": "2026-12-24T18:53:15+00:00"
     },
     {
-      "text": "NORAD Santa Tracker 2026: How to follow Santa Claus’s sleigh around the world on his Christmas Eve flight - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZEE1dDNOS1lsYmtnYXc1R2tNQkRCN1Q4M3c1bWZBNGt5THc0WHlBbVNJSVRpSHpPaDE3NmZoc3BtUlh2OXBTTm5lWXVyMVBWOWtXMlpKUnQwaUdoSGNoMEpHazcwbm5SRWl4SW9jMnJOcnBQZ25GQzd0SDR0cE5HaUFjSDFweU9TRWloN2Jsd2VNRVpCRG1oWE1DYy1SYzNnaURXeXlDckZzUVBpUW1GeXNpOGJKMmZ5T2o3bzNGQ2xzTjRmX25NUENRX3RFamFsdFBGd0VmQkd5cDcwcldoLV9IYWo0YW9ycEZCanJmd3ZqZw?oc=5",
+      "text": "Trump will sign sweeping export controls bill despite reservations - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:41:33+00:00"
+      "time": "2026-12-24T18:19:08+00:00"
     },
     {
-      "text": "OpenAI employee responsible for AI model that created virtual world - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXNhRzBteUZjQi1VUUlIdTMwZFY4aU0tMDlIVzlXUnNJN3YyLWJ6Nmhkdm5OQWdEUEZOY2FuTWhJcHdzM0d1TXFjbGFEa2xwZ3pJSXFXNlJCQTlJR0tYN09hM3dJN3RqTDdZcVp5Vkt3ano5TTROdE9LQWdONExSaTJ4MVlLNC1neG9peTVaV2ZTc3dIZl92MU9DT0ZPZl9uVnpMbkJR?oc=5",
+      "text": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWRMZDFIZjBYaVhhSVl0Y2JRd2dDTHFxWkswS2g5Vk0zS3luMzVqSG8tR1Y5TnIwZks5WC1zbU95Ull1NHU2UXhWaWh5ZHNHX0dFTFU4bXhuNzNCVDZGOFFzc3lqU09reXR4X0Q5bjJyNHZFWEtoeURZZ3BUcjNvazBQcFpNelIzNW9BNEhQY1FPNmlzZGtQSC03V2ItX1o3TjlYb0xHYmJpR2ZfcDZZcE1EQdIBuAFBVV95cUxNeDd3NWtHUTFzOHphSTB4NDM1RWFPZG14aGppdzJfODVLX3R4d3JjYkMxZ2hKcXo5UUJ4X1FLLVBqVHNiQkV6djIzSGN6aldvN0FFUWd6MVRSNmU2YXdXZk94cVZJZWhsOFh5aGdBSFNGZkkwU1VzV244Rl9OSW1QQ2E5Mjk2NFFKc1hsSUtIWDlvOGh4LWo3SU5jMjhvMTFaYkx5cEtCclRXOG0takphRzV2YWNHVkhG?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T13:29:28+00:00"
+      "time": "2026-12-24T17:51:04+00:00"
     },
     {
-      "text": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-24T12:42:36+00:00"
-    },
-    {
-      "text": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "text": "Singapore to Bring Criminal Charges Against Megaspeed",
+      "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T12:27:23+00:00"
+      "time": "2026-12-24T16:45:13+00:00"
     },
     {
-      "text": "Stormy Weather",
-      "url": "https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html",
+      "text": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+      "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-24T11:28:34+00:00"
+      "time": "2026-12-24T15:31:19+00:00"
     }
   ]
 }
