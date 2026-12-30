@@ -1,193 +1,72 @@
 {
-  "generated_at": "2026-12-30T02:57:03.823832+00:00",
+  "generated_at": "2026-12-30T10:31:39.877643+00:00",
   "lead": {
-    "text": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-    "source": "CNBC",
-    "lean": "center",
-    "topic": "business",
-    "sourceNote": "Markets and business news.",
-    "time": "2026-12-30T02:46:25+00:00",
+    "text": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+    "source": "NYT",
+    "lean": "left",
+    "topic": "top",
+    "sourceNote": "New York Times homepage feed, long-running and stable.",
+    "time": "2026-12-30T10:17:27+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "Netanyahu won’t vacate state-owned apartment after losing Israeli election - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGtqMWxWb011amU4STVGRlRZMHVidnVmb0V5ZXhxRE11eVVIRHNodTZHejM1RHRZajFUMkNCSFIyODFPZjh2UjF0ajRaTE0tV0NHMFAyb2RvSmxRTzlrMURRZVFSdjMyRHJ3UjRHdEtQTkpDcjhSY3FSelVjWEsxeVoySTI1YUpVdFlDOG81bXV2Tzg2a2NGSVF3dXFBb21xUjdKRExBZU1qNXRoRnNKUTl0Zk9UVUZUNlBMYi1jSQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T02:31:56+00:00"
-    },
-    {
-      "text": "Haley criticizes President Trump for military strikes against Cuba",
-      "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
-      "source": "The Hill",
+      "text": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
+      "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
+      "source": "CNBC",
       "lean": "center",
-      "topic": "politics",
-      "sourceNote": "Congressional/policy coverage.",
-      "time": "2026-12-30T02:31:33+00:00"
+      "topic": "business",
+      "sourceNote": "Markets and business news.",
+      "time": "2026-12-30T10:17:05+00:00"
     },
     {
-      "text": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQW9iYlJKb1h5MEFZanhOaVR2S2VXVHg3WEcxTndKV1dJRFVSeG1kRmkwejI3SGY2R09WdmFQMVV4UUV4REt4NVd1SWhXNGpBSlBQUFBXYVE2N2dKbmUzUU5CUkQxZXkwNmFzY0U0OUwtRU1IRWNDdms3c2xmZmFkVXhyMlBmMDNqNWpLM2VOcWtrU3ZBdHB5ZExNZlJEY3hQa3RmaEl2XzNOLWV2aFhMSGhJQWdwOEQ2MXc?oc=5",
-      "source": "Google News Business",
-      "lean": "unrated",
+      "text": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC",
+      "lean": "center",
       "topic": "business",
-      "sourceNote": "Aggregated Google News Business topic feed.",
-      "time": "2026-12-30T02:30:28+00:00"
+      "sourceNote": "Markets and business news.",
+      "time": "2026-12-30T10:15:02+00:00"
+    },
+    {
+      "text": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "source": "CNBC",
+      "lean": "center",
+      "topic": "business",
+      "sourceNote": "Markets and business news.",
+      "time": "2026-12-30T10:13:40+00:00"
     }
   ],
   "col1": [
     {
-      "text": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRDNCU29YRXljTTVncENneldSMEI4LTdGUnluREVfYXp1WHUwQm4zaXVEU1B5S0xaelpYeGFqNFluRnE4RVB5OHYxYnRCZld0elpvdkgwVGlmS0ZRUEJmZnhyMnpNTDhic3NxSkJHS0ZVbWJLWDVaOTdVS3BjZVh1QUt0OC1GSmdpdUozTG1EbFI1X3pVakhORWxhVWJtOGhYYWVKQ0JuWGR5dw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T02:26:15+00:00"
-    },
-    {
-      "text": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-      "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+      "text": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-30T00:21:26+00:00"
+      "time": "2026-12-30T10:03:04+00:00"
     },
     {
-      "text": "A Houseboat Floated into Logan Airport in Boston",
-      "url": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-30T00:14:57+00:00"
-    },
-    {
-      "text": "Xi Jinping Is Creating a Succession Crisis for China",
-      "url": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-30T00:00:05+00:00"
-    },
-    {
-      "text": "Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYlJUZ1pRN25UNXhWS0ZZSk9sX1ZzWGtJMkxzT2M0Z2ZWT0lnQkFvbUd4Tnh4UUowNWN0MmdQWVVVTWlvQWxKTi12dHdkTFNlY1ZUUW1tdHlvVk1QUWszRU9wTGZjWkJjSTlPajJ1M3lEaG1TazBGRVBaeTEzWnBTUlh2Q3lKenhNSmFHakZZZUFTQlpXSHdkay1zR1hFa0tIQmgtbGNBZEZkVmVnOVpxWHlVaGliYmdD?oc=5",
+      "text": "Asian shares rise, dollar steady ahead of Fed minutes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-29T23:00:16+00:00"
+      "time": "2026-12-30T06:49:03+00:00"
     },
     {
-      "text": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-29T22:49:36+00:00"
-    }
-  ],
-  "col2": [
-    {
-      "text": "Google System Breached by Hacker Who Stole AI Model Code - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+      "text": "Horoscope for Wednesday, December 30, 2026 - Chicago Sun-Times",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZTlkZkdfQUs3VVdfNlI0WThoUkY0MUo3bGdMdk1LRTZSZ1hkdmg4ZU5VWHV1Q1dvOW9qZTBRM2ZDdEU1SWNpempubGttSFdGUjZDaGFuMnBtSGMySkxHaVphZ0Q2SmI0RFE4NFRJWVZoTk9uQjk0b1lMbHpLZ0llbnY4MDdOUmRmU1NCNGg1ZkNxQm9hcGZiMUdn?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T01:32:00+00:00"
-    },
-    {
-      "text": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\" - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDllZXRkUEVmTjBqTGQ1cmdQQU9YZnAtVWFkQTdzRHM1N3FVd1R6REZ4U0JPUno2LTJmbWhueC15UWIxQ04xTVJGQU5qZUg3c2dCZF85SFY1YU12ZExPSU9zWHh4b0ZXZjVZczVzRWd5aEJvbkFOak53MG5FRkpWcW5xSnB3RHFPc1FF?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T00:20:30+00:00"
-    },
-    {
-      "text": "City Council passes budget on last day before government shutdown - Chicago Sun-Times",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T00:10:00+00:00"
-    },
-    {
-      "text": "Elizabeth Holmes pushes to vacate fraud conviction as prosecutors counter she is relitigating her trial - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSEl4MHNIanctdzU0Z212TW1GUS02QWNyYm9XUE9aY1BaZzdSYkFaS3lNbkt5X0xYYms3dUVULS1oTTR3aUNvZG1fVkxFZi0yN01GOHJtY0xuQmxzVTEySmNibHBxeDFnSGhocWpPSzNwNllqbm5NRzdWY3VvZ1FJc1dVdUc1ZFotc2VjUnZ2V0M5bEl1V216eA?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-29T23:43:04+00:00"
-    },
-    {
-      "text": "Attacking Cuba Was a Serious Mistake",
-      "url": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-29T22:58:32+00:00"
-    },
-    {
-      "text": "'Mind numbing' snow in forecast. Here's where 12 feet could fall - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlZjaEhiMVFGVXBNV20zMEhhenBFelJPVGw2cTN2ZkZxb2pYVGYxdmg2Vkgzamw3QXNPUE43cXJIV1FjTFNkdmFobjk1enkzSnBQQlp2M2NZN2piSnBPUXcxbEo5bl9Bb2cyUDFncEJKUTR5YzRJZmhZR1B2b0pXbUF0ZlRYTnM1TTdKWG8tZjZJc3E1QXNBdUZia0lFbS0xN1c2WUVqT29Kdl9YOFN2c2pybGlNV2c5N3ZzcnZxM0o0QWlkemxqQ05Idjh6SENs?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-29T22:47:00+00:00"
-    }
-  ],
-  "col3": [
-    {
-      "text": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-30T01:13:03+00:00"
-    },
-    {
-      "text": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWWpmZXl3bDBGai1xTHktWXVjNUVMX3BOMlNPU0M4OFhQd0lwX2hZbEJQYTZObnZfYnJlc2tzSjIyeW9Eb3BZQllsLXo5R3A2MmF2OVY3cU9iOXZlSXhidmdsZTRPSzhvdHZ0Y2Z3cEtDRjJlQi0xTWRaZFBxOTVPTFBHdWpfaHNjbUkwbmpUZDRxaFNGZGF4OUladHJwcGlJN1RoVmhuNWUtVlBqaV9fQVdlNUdtLUktSlZHaVdVQ0RybWJ4XzZV?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-30T00:19:14+00:00"
-    },
-    {
-      "text": "Trump’s Effort to Link U.S. Protesters to Cuba Reflects Broader Anti-Left Drive",
-      "url": "https://www.nytimes.com/2026/12/29/us/politics/trump-cuba-protesters-anti-left.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-30T00:09:55+00:00"
-    },
-    {
-      "text": "Law Roach Reveals Shockingly Low Amount Zendaya Pays Him for Her Show-Stopping Red Carpet Looks - E! News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa0h3NzdfNXpjQlpWN0JJX0t2WGh3ell3Q1A5dzRYZmRsT3BkQ2ZBTElJVGt2dURpckVqdTZUY2xIYm5zMkJKa3liRGdZOXd3QmowdnZkaW5YOUxZOC1icTB0NFZHRkxxeEplTGZqSVk4RUVPNjR1RHVWdGc3UjZnTTlaa2h5eldJVGxTNE1UMktmaE5IbUhEZElQMjg5THRTZGNnOWpGenI5S29mVWc?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-29T23:25:00+00:00"
+      "time": "2026-12-30T06:01:00+00:00"
     },
     {
       "text": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
@@ -196,16 +75,137 @@
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2026-12-29T22:50:13+00:00"
+      "time": "2026-12-30T04:00:51+00:00"
     },
     {
-      "text": "The Pope Got a Surprise Present: A Puppy",
-      "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+      "text": "Watch OK State Eat Edible Mascot, Celebrate Pop-Tarts Bowl Win with 'Snackrifice' Ritual on Video - Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeDlBaC1OMktfU3hzOHNWMjZIWV9PcFNFMHdoeFpXaFhPeTRJZlVZLXM0WUZZa2s5X0VVaTVWdHpiQkNIX0FBSjFnUFptM2dFY05kSUh5bU52Y3pjb3NmTFE3OXI1LUQwOVotQlhZYTI2VUJEUzJwNW9GTW8tUGRGVy05MEtwenVtMWVBcTZ3MmFnNk1GSUR2clU2bUJPWURzUDRCOUpGc0JPQnJXUEdCckJ3Ylo5SFBiaEVNTUlNUlJHSjJTaWx0RkQ4UQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T03:04:10+00:00"
+    },
+    {
+      "text": "City Council passes budget on last day before government shutdown - Chicago Sun-Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRRaGhVOEFRRDY2Yy1VX2swVTFrUV9Fc3pINjRzNVM2TUFGbmtyMVJtUWJTY3d0b1dhdHg3SDVBNTktRUNlOHJ0VW1Sc1JNUEp2REtjdG9IaU9DMm5acWR1SF91cUdCN2pDRnRrOUUyU1pUdGxCSTMtZmgwdVJRNmZ6M1VYREpKc3ZYblY3UEExbl8yYzlLcC1ZR2lGNG9i?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T02:41:00+00:00"
+    }
+  ],
+  "col2": [
+    {
+      "text": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T09:05:55+00:00"
+    },
+    {
+      "text": "Google says hackers stole code from Gemini AI models - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T06:07:25+00:00"
+    },
+    {
+      "text": "Massive storm moves into California with blizzard conditions and heavy rain likely - AP News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T05:43:00+00:00"
+    },
+    {
+      "text": "Kim Jong-un Vows to Deploy More Long-Range Missiles in Wake of Cuba Strike - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWm5NVEdXa3VXSW91Nmd3VmFfRzlKVzdhZ3F5VFl1aTNNZWNGOTJSZFJ3V1VtOWVQVHpxREFjY2l0Q3BvdXk0S0JodXIzbVl4c2l1ZWNXQjJpYUVMQXF0ZVBKMTFFR29QLTBjNGtUc1RrdTFLVW4xVThUNzJaXzVzVjh2YjlzUVJKWWc?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T03:59:06+00:00"
+    },
+    {
+      "text": "The iPhone 18, 18e and Air 2 are rumored to launch in early March - GSMArena.com news - GSMArena.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWxGOERuVm45TW5fZU1BNzI3YmRTYkd3V1loU3VhNjNtbGNZY2M2aEhhMFlNOHJxR2N5MnpzWnk3OE40VVF4dFUyTFlHR3dKN1VjR3JqeGlaS3pFTHhwUE1UYmlBM3FDZzRRU3JTbzh4aVM4MWNocEM2ejllc3k5OGp6LU5MZ0V1bTB2b1Q3MEZWSnlMTUcyaW9rclBtdjIxRHBUYVNqY9IBowFBVV95cUxNSExTQ0NGaHF5QVdtbV84NmhZUTBEUXZINEZSN1BrTFhBXzJRRUQzRHc0UTNNR0lWaWhvbzNkZlBSTlBmVlpSNnJwaUZIWWhrc01qUUttN3FyeTJtaUVxT1g1dnU3SGVUTzZuZXdpT1dzNWliRXN5aE1rcFYtWGlyRGt5czNFREoxdDc4UzFVanZoNGVZUFNlQmR4WnRxaE9UVTE4?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T03:04:02+00:00"
+    },
+    {
+      "text": "Rich Paul Reveals Draymond Green's Reaction to Warriors' Anthony Davis Trade with Wizards - Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZoM1ZRY0VkRENBbzVGVm1EMHI0SzBoWlRuLWRxbXdHdXdFZXp3ZUpwR3h6bGcySXJxd2hiOWtwR3lIWS01UExLMm5Ic0tESzZmckQzaTRySnBfb3dDWFFLZllibVM0MHBaUHN0RW1KSURKdzdBY0lueE5JdTQ5ZGUwd2tyOFVKNV8xbmwyeFhWY1NPbUV2ZFE4VHlDUWhESm9ta0U5enNJS2M0SG1Gc0p1M2g4cVdmNmt5ZXhxMGlGQQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T02:14:01+00:00"
+    }
+  ],
+  "col3": [
+    {
+      "text": "How Can Congress Help Peace in the Middle East? Acknowledge Reality.",
+      "url": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2026-12-29T22:46:05+00:00"
+      "time": "2026-12-30T08:28:24+00:00"
+    },
+    {
+      "text": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T06:05:58+00:00"
+    },
+    {
+      "text": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2026-12-30T05:01:06+00:00"
+    },
+    {
+      "text": "Trump says Rubio having ‘extremely good talks’ with Cuba in wake of US strikes - Politico",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNGFRS1NSMDJwM1M4ZUZuanlnZGFOQ2V1XzVGaUYyQ1FRUGdPa1h0Wjhzal9IWWNTNzdUbVNhSG9peWZOS2ZmeDJHUUUzUGhnUXBtRWUySENXdWFmRUNwcXQ3Q3FFOS1GOTBCZFhULUU4Tjl4R2V1bDVzUV9JNDdSOUVSVQ?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T03:14:00+00:00"
+    },
+    {
+      "text": "Joyce Carol Oates Body Shames Seth Rogen for Some Reason, and Then Claps Back at His Mom - The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmRXSDl3NTVMT051Q3FvUThtOTFpQVUzZlJFT0tnZmhkZGlfZVZNeWZvblBRLVl2WXFTcDVfemh1ZDhGZkMtNlZIWTA0NFcxNlp0YWxncHJ6SU9rRXVUc21KN2psNTBXRkRHN0NvTXpCczg2ZzVYdk41NXB0Ri1iR2JOQzBZT0Y2cFg0OTh2dEQzRVFEYmtPUnNmMDNscGljS0x4clNVYVRaVXRU?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T02:47:14+00:00"
+    },
+    {
+      "text": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street - AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2026-12-30T02:09:00+00:00"
     }
   ]
 }
