@@ -1,90 +1,72 @@
 {
-  "generated_at": "2027-01-01T17:15:18.352466+00:00",
+  "generated_at": "2027-01-01T22:51:14.217054+00:00",
   "lead": {
-    "text": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
-    "url": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
-    "source": "NYT",
+    "text": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+    "source": "NPR Politics",
     "lean": "left",
-    "topic": "top",
-    "sourceNote": "New York Times homepage feed, long-running and stable.",
-    "time": "2027-01-01T17:06:26+00:00",
+    "topic": "politics",
+    "sourceNote": "Public radio, nonprofit newsroom.",
+    "time": "2027-01-01T22:42:56+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
     {
-      "text": "AI industry stares down PR crisis in 2027",
-      "url": "https://thehill.com/policy/technology/6310070-ai-industry-faces-trust-battle/",
+      "text": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "lean": "center",
+      "topic": "world",
+      "sourceNote": "UK public broadcaster.",
+      "time": "2027-01-01T22:20:53+00:00"
+    },
+    {
+      "text": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2027-01-01T22:12:26+00:00"
+    },
+    {
+      "text": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
+      "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/",
       "source": "The Hill",
       "lean": "center",
       "topic": "politics",
       "sourceNote": "Congressional/policy coverage.",
-      "time": "2027-01-01T17:00:00+00:00"
-    },
-    {
-      "text": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-      "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T16:57:34+00:00"
-    },
-    {
-      "text": "Mamdani Ran on Big Promises. How Has He Done So Far?",
-      "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T16:54:45+00:00"
+      "time": "2027-01-01T22:00:00+00:00"
     }
   ],
   "col1": [
     {
-      "text": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
-      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "text": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+      "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T16:52:35+00:00"
+      "time": "2027-01-01T21:50:26+00:00"
     },
     {
-      "text": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T16:06:53+00:00"
-    },
-    {
-      "text": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+      "text": "Rose Bowl postponed to Saturday amid massive rain in Pasadena - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUNBWW5uWlR3dVlCWTc3ekVOQ1ppSlpZdUJGS29UU0JVeFBmdWxBR3VYSmpXVlVwemIzRDVkcWFxUGdwU3RfZFVoamFHUmV3ajYxUTNRMGwtRDFXUWNJSW9SZUlPZHgyR29IM1JZcFF1Y3d4RGhjbmhCQ2J4a28yTWlMY1hhNkE2MFBTN0xuazB4akhWLUhRVGRtbTV1WlVrdnZjZFE0dFBtQ0swbGc?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T15:05:15+00:00"
+      "time": "2027-01-01T21:02:00+00:00"
     },
     {
-      "text": "Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUZHRE9MZXFSTU9KMi0zYmwtVW1rUXFwbDFxLWxheldqV210TGxzenBoNlRzVVlUNVZ2Y0JZa0lqSGZzR3dJRmxEMlE4cm9KN01jOTdxTWktVkVxcmdLZFI3Y2tPbXZwZUVvT2oxMTc0TF9ZOXZxelV4N3JqMVhMODlQWXJ0MXNObkQ0cjc4RVlJdUgtZERpQUFZUXdacWNnRGhuUERoSW1mSkswT3lybmRXRW1idw?oc=5",
+      "text": "California Supreme Court rejects Newsom’s plans to empty death row - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUxTQ25EbngyM0FCOTFRdFQwNmtVd0JzNEMzMHRNdWhwdDNEb0lmSUlPVklTZU5GSG1NVXFYMG8yd2Y5WlVsSEJwZ2JIUlNxQ3pVN2RMeTBzLW13ZWRUSHQ3Rm9lNDhzS0VSTTg4LV9rRTJRR0Qwcld2RkhqR1dkMTdhWUN4SzVscWFKMW1tWDVXY19IS2xlUFRwekZXa2E2d1RKZmRKY0Zsc1lMbEdZbGpR?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:53:34+00:00"
-    },
-    {
-      "text": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T14:23:49+00:00"
+      "time": "2027-01-01T20:44:51+00:00"
     },
     {
       "text": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
@@ -93,119 +75,137 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T14:16:10+00:00"
+      "time": "2027-01-01T20:11:27+00:00"
+    },
+    {
+      "text": "\"Making a Murderer\" subject Brendan Dassey gets life prison sentence commuted by Wisconsin governor - CBS News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLURxc096YWR4ZFhfTHoxcWtRRDBOamFaa3I4blRyaXNjVVh2SGxkbWlueWlOeXFPUmFBdkZ4WjJTMGtsaklBdGxHaVNNRzQxY3NXellKNy1zcXA0UjNjVjVxSHR1eGJXZW96UEJoLURRVnFIbmczYzBxZHpySXdOQzRGYlB3Wjc4VzkxQjh1ZW1ZU0M2cTJ3?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2027-01-01T19:42:03+00:00"
+    },
+    {
+      "text": "Guest Column | Why you should wait until February to set up your fitness tracker - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZnJBZ0w5eTF1bEx6R0NFS3hHYUdUR3RCcG1oeklqUTZmbUpQaUswS0VIZHY0a0ZQZWtScGVfTFNpT1J2TjRJZ1NOclRmcFh1cWFxMTlOUWFwcThlTVc0MDB1LUlpM2xFWVIyUmpXbWJVZjJTdEJ3aGdUUEdab3JkR1ppSWdleVBocm1EZ1lPMWZKSVdMODBhMV9qRFNvM0pXQkNxNzV2R2t2WXZNRVhDN3pn?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2027-01-01T19:00:00+00:00"
     }
   ],
   "col2": [
     {
-      "text": "How One Democrat Overcame Attacks on Transgender Issues",
-      "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+      "text": "Box Truck Explosion in NYC Leaves 8 Injured",
+      "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T16:33:26+00:00"
+      "time": "2027-01-01T21:46:13+00:00"
     },
     {
-      "text": "What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.",
-      "url": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T15:49:06+00:00"
-    },
-    {
-      "text": "The Most Anticipated Movies of 2027 - The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3BCREYyd1NlUzZxc2xwLVBJRW5nV1JrR3pKMk91dXFUanlBNHU2MkJubjNTNkkxMU5pQzg5NmI5Y2FYemdGcjg3WkwxWVlPZExpZzNRWUVFUFYwdHMxdzlWQ0hMVVhzUmc2NmRaaWczeG0yTlVieGx1M1g3N3pZSA?oc=5",
+      "text": "Notre Dame holds off Iowa comeback to win Cotton Bowl, move into CFP semis - ESPN",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDVWZnR1QVZOYUR3dWg0ZGpCYzJxeHlQYVhzTjdNVnV3VEI1dG9MNGtGQnNpMnhlT2JzcXloS0kyT3BvNjJVWmlnYzFYSVdkRjBoT2hiUVNNd3RIMlpLc0lJS0VwRXNnV2t1YmV0Vk9hNE5oalQ0YXNVUUZ4bE95cU5hb3p3WHlWTlk0Rk1GUDdyNkZWMTZkX0MwMjlnRmZxRGJqYlB6UQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T15:00:42+00:00"
+      "time": "2027-01-01T20:52:00+00:00"
     },
     {
-      "text": "Joe Burrow, Bengals battle to AFC North title on New Year's Eve: TNF winners, losers - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcVA0d3hvdnZLd1U2VTB2UlV2Ym1kMUh5bWdqVGs4dFRyLWNtNnQ0b3ZMT2xoQV9qX0tOc0ZKSmV4dmR2azdBR0VzUVB2SXJvbGZHbld5SUowcS11Q1UzNWpmX1ZaZzNKdmlWY1FjZ3VnbFcwNU42alphT1NCVUViNFp0Y0dNRXlDeTdLTXRfUUlWVFR2aWNvRnZVOUdudERUUF84cklNa0tnU2RYaC1sa1dkRnhuNUZkcThFVFBsbmlvVjEtRTMxV2I1aXlyMHVNdlhoS2R0Y1BaYlAtV2FDbA?oc=5",
+      "text": "Truck explosion in New York City injures eight people - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxY294dmdYZlRjaEhLb0ppdXFOSFdCVEYzVmEydWR4TWV5SmdkaUFiZ2h2Sm8zRmRmVEF5SVpRcGVpQVNYUExUNDlESmk1dWRYZjR4ZExidEZidzg?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:51:00+00:00"
+      "time": "2027-01-01T20:38:39+00:00"
     },
     {
-      "text": "Andy Cohen brutally trashes Ryan Seacrest’s New Year’s Eve 2027 broadcast in shock rant: ‘It’s dead over there’ - Page Six",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUx6bG9TenRWWnRfOE82RGFmODRrc0J0dTR3d3FLb2c3dnZSWERHcDRHSm81MFkyM0hmSmdXLS1KRFFFWE90Ql9PbTh0MHFvVjVwZHZzc0JYek5UZVY5dFhPcW52YkZCNFNtQ3E2UTNvOXhvVUl6NFNhNEVKdm52ekx6R2R3S0E1bHotbkp0SlNMVnVWMUtiWnIybGRHQUdNbWdEZ1pEdnFVSjlwNHhDS1NyRUJYdGJaT3lpeVd1N08?oc=5",
+      "text": "China threatens countermeasures after Trump signs car import ban - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:21:00+00:00"
+      "time": "2027-01-01T20:08:00+00:00"
     },
     {
-      "text": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-      "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-      "source": "NYT",
-      "lean": "left",
+      "text": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
       "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T13:48:22+00:00"
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2027-01-01T19:32:25+00:00"
+    },
+    {
+      "text": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida - Axios",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
+      "source": "Google News",
+      "lean": "unrated",
+      "topic": "top",
+      "sourceNote": "Aggregated Google News top headlines feed.",
+      "time": "2027-01-01T18:48:28+00:00"
     }
   ],
   "col3": [
     {
-      "text": "Extreme storms slam into Southern California - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1wYllUSnFDam5QeWhhYkJYTUFISkJBTUhDc0FsTzB0Z2F1ckhZUWo3TXhKZERMWDZ3REtmSHFJRTdwYkx6QUxKLWRSdmt1R2F6X2hXaFB0TFNVejg0cFpfWEFGUWpJMnd0ejQxRDM4LUNPT0xtMUtnbDV2ZTNkSnBJUW5VNVVLb3RWWQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T16:33:05+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T21:28:26+00:00"
     },
     {
-      "text": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTY5Vk9WM215YWdSZ3FIb2VqcGlJR2VFYjdiRkhqRnd2RE5wZTJlbFZGMGVHbEdoTGhOQkZabllvdHNTbVNOZDM1QkNsYk1tcGtNZkp5aXd2cWd6VEcwcUdXc1VoeUtHQi1pQzZRXzBxVVJTUmtnSk9kYl9nRUhoQUFvTmpHczNnVXJuVElfdmlnV3VvLTJ2X2FsUzRGYllBSjlzMXhnVmI1NERHanFLb2M0V0MwdkR0NEszOTRNbHE5cFBZbDRFdw?oc=5",
+      "text": "BYU vs. Georgia live updates, score: Follow College Football Playoff quarterfinals on New Year's Day - Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObVpFZUg0RVdTQlBIUEQ4Y0VkSVhQLXU5d1RfVzk4T0tKZ0VRdEx5MWowSm5uWVdjUloyMjh1SWRvTVVBLVBZQW0yc1J1el9UQjB0SzJuNlF1YTNrZWZQN09BczVKUWdHRU9xa1dOUkRyR2hjR3pYNEZXY2lIeGx0Skh3MG5DVGhTQWt3eUFDaHE3aUJoYlNpdkJQTU93cTNqQlRWZmRRMEFEdTRReXJ6ZmFvT2E5VFVfdlE0eFhrN2x1b2pUOVR4eEx0YjdReklZUXZERnc1RXZtZ1RjbERpSzM1bVpMYXBwLTZPTEdEbw?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T15:31:47+00:00"
+      "time": "2027-01-01T20:50:05+00:00"
     },
     {
-      "text": "Taylor Swift surprises fans with New Year’s Eve message manifesting ‘high hopes and good vibes’ - Entertainment Weekly",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qQUswMVNjOHBCclJiUTlIZk9oUTZwY2xnQzUtRkx1Q1drakxxdmRMWTlRTUdyMWdMVzdjZmU5eDhBU1pycHBRU2Y2YlczWk5mOEhFazJHY21qOW9PSmQ4OW9kbHBlU3VjVjhvenZLMW5RNDVEY1lTdXpsMEt4dw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:58:57+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T20:25:15+00:00"
     },
     {
-      "text": "New laws in 2027: Minimum wage hikes, social media rules, AI disclosures and more - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQmpfQld0MGhHMjcyMHk0ZEo3Q0dzWWpqcjh0UVB6M2NfaUZtc1lfcDVkbVNvZmpfaXhDX09TeGFOblg4WnFaZEROUXRHUm9TVzZua3ZLbnM2bEVyakFWWHRzUW5zMlE?oc=5",
+      "text": "Here’s where things stand as US-Iran tensions rise again - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:43:00+00:00"
+      "time": "2027-01-01T19:57:00+00:00"
     },
     {
-      "text": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
+      "text": "Storm soaks California amid wind and flood warnings; Rose Bowl postponed - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkxNaGhVV3RDQmtjUld6RjVyN0RfYzkyUzRKbDh3MVJpaTdQZ3ZvRndZRkc2LUgwbWtaYlFyYlRSd2h1SDBpZjZVYkVPQi10VzBKT1YyNHFjenZPaURGSnQ5TjA3Vm1kclE3aWxhOGx5VkpwWW9sU0Q3TXJWemVick5MVFlMaXFacU95ZW9WcHdkUQ?oc=5",
       "source": "Google News",
       "lean": "unrated",
       "topic": "top",
       "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T14:17:19+00:00"
+      "time": "2027-01-01T19:12:47+00:00"
     },
     {
-      "text": "The first day of the Democratic Congress will go like this - Politico",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXlqUXFpSGRRV0RTamszQ084d2NZTV8xWmZreUwzbk1Qbnc3MEtkbjRLRGFzSm1JeFJ3WE9PRmUwdjRTcVUzWjhJdHRUbi0wXzM0S3hSRDVtb0I3aHNHMjRVUkZHWGNyOFZFTVQtbmpqakh5ZzJqSVdBOXJ0N0c3VG4tYjlRZw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T12:00:00+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T18:46:27+00:00"
     }
   ]
 }
