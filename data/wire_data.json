@@ -1,17 +1,46 @@
 {
-  "generated_at": "2027-01-02T03:16:20.595239+00:00",
+  "generated_at": "2027-01-02T10:45:12.169541+00:00",
   "lead": {
-    "text": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
-    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-    "source": "NYT",
-    "lean": "left",
-    "topic": "top",
-    "sourceNote": "New York Times homepage feed, long-running and stable.",
-    "time": "2027-01-02T03:13:48+00:00",
+    "text": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+    "source": "CNBC",
+    "lean": "center",
+    "topic": "business",
+    "sourceNote": "Markets and business news.",
+    "time": "2027-01-02T10:42:00+00:00",
     "kicker": "DEVELOPING",
     "deck": ""
   },
   "tier2": [
+    {
+      "text": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC",
+      "lean": "center",
+      "topic": "business",
+      "sourceNote": "Markets and business news.",
+      "time": "2027-01-02T10:35:50+00:00"
+    },
+    {
+      "text": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "source": "CNBC",
+      "lean": "center",
+      "topic": "business",
+      "sourceNote": "Markets and business news.",
+      "time": "2027-01-02T10:28:23+00:00"
+    },
+    {
+      "text": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "lean": "center",
+      "topic": "world",
+      "sourceNote": "UK public broadcaster.",
+      "time": "2027-01-02T09:33:32+00:00"
+    }
+  ],
+  "col1": [
     {
       "text": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
       "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
@@ -19,166 +48,72 @@
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-02T03:13:26+00:00"
+      "time": "2027-01-02T07:31:33+00:00"
     },
     {
-      "text": "Trump's Iran strikes set up showdown with incoming Democratic Congress",
-      "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
+      "text": "Stewart Brand, Creator of the ‘Whole Earth Catalog,’ Has Died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-02T03:38:48+00:00"
+    },
+    {
+      "text": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-02T02:39:09+00:00"
+    },
+    {
+      "text": "Box Truck Explosion in NYC Leaves 8 Injured",
+      "url": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T21:46:13+00:00"
+    },
+    {
+      "text": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T18:18:52+00:00"
+    },
+    {
+      "text": "Live updates: Trump will address US strikes against Iran in morning briefing",
+      "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
       "source": "The Hill",
       "lean": "center",
       "topic": "politics",
       "sourceNote": "Congressional/policy coverage.",
-      "time": "2027-01-02T03:08:00+00:00"
-    },
-    {
-      "text": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California - The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0ZkTUpBdjcyVG51STR3S0ZuMFI1eXFPendxeGtBQ2pCeXB6MGFabDZRY05ZcjNVYm1JdVJ0Z0JUSWxROFMxRHU1SFg4WXNtRzZkX0UzNUFVTnV1aUNCNUxhWUYzNGZOUFRrS3VQQ040d3RpTjVERU1KRFRIZm9JeWx1MEhUdHJ3dFpXT3lR?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T03:04:00+00:00"
-    }
-  ],
-  "col1": [
-    {
-      "text": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
-      "url": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-02T02:56:43+00:00"
-    },
-    {
-      "text": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard - AP News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T02:27:00+00:00"
-    },
-    {
-      "text": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
-      "url": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-02T01:20:19+00:00"
-    },
-    {
-      "text": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBUTU5RU0RJM3NUN2ZFNi1kMTMxVFN5VExqX2tSSGZJRnFYaVRlamgwck1JVHphelptcjhTY3paZUIwQVdmdFpYSXpFaEUtc0VrUVlBMTN0MlJ5anlISWd5djNPM05BcThlekw4TllsLXZUbVpYOVd5d2lfOHBXRFBjTzdvN2tSa2FYbE81SHBTY2RBUnlLMnVNaVAzZkdLbUlYMQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T00:22:00+00:00"
-    },
-    {
-      "text": "Plane crash closes Fort Lauderdale-Hollywood airport - WSB-TV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbF9GY3FTZGF6SzJkMXlUQ2FDOTNKOG9FV3pubVZwbGJVX2R3SEVuYUxTc0ViMFgtbldKYzRGREdCMDUwempLYjR1MU5MOVN3eFh6LXducW5lVk1aVE1VZk1DVDFlQjBjUmxZM1MzUm81M0pMc3BCZ1ZOSHA3a0dGYmN2Y0VrbXJnVTVQTUJhbTNHelZpb0NyTzlTS2hkb3pGalFma1J4ZTB0TGtIRUR1bHpNa9IBxwFBVV95cUxNMEV4aTNYQmlGVS1aUVdwZnRzRExWQlJxZ3R1enhjQ0NTLU9xdVNKZmxHNHhIMk1vSXhpR3lrZGFVQTZPMERyVGJzdjFOM1pyTWpzWHFJZlJXTXZnUjVxVXM3bVFtYlpZUjI0NWUxMGtEaGVzYzhSbWh2OW5obWJaNko1anoySTZOVXk0WlpNOWFfY2FqTlQ5WFlOVnlkS2w1dlVhTm0yYkxnTU42a1ZnaVpxNmwzS3NlMUVzelhWRTZVUUlhc3ZN?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T23:12:12+00:00"
-    },
-    {
-      "text": "How A.I. Coaxes Us to Turn Our Brains Off",
-      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-      "source": "NYT",
-      "lean": "left",
-      "topic": "top",
-      "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-01T22:47:56+00:00"
+      "time": "2027-01-02T03:39:04+00:00"
     }
   ],
   "col2": [
     {
-      "text": "Trump Declassifies Sensitive Intelligence on Iran",
-      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+      "text": "Massive Strikes in Iran and Trump’s Unclear End Game",
+      "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-02T02:44:00+00:00"
+      "time": "2027-01-02T05:03:33+00:00"
     },
     {
-      "text": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+      "text": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
       "source": "NYT",
       "lean": "left",
       "topic": "top",
       "sourceNote": "New York Times homepage feed, long-running and stable.",
-      "time": "2027-01-02T02:08:44+00:00"
-    },
-    {
-      "text": "Jessica Alba’s ex Cash Warren secures lifelong payout from actress’ pension after $3M divorce settlement - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUtPSU9FOXJiMi0xbVJPX3B0TGRsc01kaWVTTU5FakVwQ3BCOHFNVTBQOTFRcDNYX0N3aE9Ucms0eVd2YXdxdXcwVUZxTkNYanlSaFZjWFRsTnpiTmprS0FtZFVULXNSWXJ2WV9OVjAtdEc1U043VVN5NHo3QzNMTU9RTlpBRUZtbGN6dnJmbThiMkhkNzN3UUkxS0Z4dw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T00:45:00+00:00"
-    },
-    {
-      "text": "1 big spill, 1 huge win: Notre Dame's savvy adjustment leads to CFP quarterfinal win over Iowa - Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbHBBNTJ0QmtEOW1QNGU2M3FTZnRmbGY2a0VlMmxCOV8zNjVXOTViRTIwOXRleWFieF85R0VtcjdhNVU4eFFWcmNkWWR1dS1HZUNPLUxjaWVtLWxNcHZNZzFPSlBLVnNZenpYN3YxeThFT0ZPSUFzbS10Rl9hZjg0bDdEMFB6S2F2SXRsblJrc1JkMTNsUExaeDNrR0RucS1yZVIzYXItY1NlQTFxM3lnUEt1UV9VWXpaTGtWQmJBS3hKVFEweEthdVNDMnhNU1NQRVZfb0l4RzgwU1FQNE5oUW1GTzJtWFg2RTRWSzJodXlCdkEzX2JzMWVmQURXdEk?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T23:58:47+00:00"
-    },
-    {
-      "text": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene - AP News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T23:06:00+00:00"
-    },
-    {
-      "text": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery - BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUa2I4cGhRaFl2T0VfTktLNnQ5SU1weUVuS1ZOUGd5NjBkMW1SMkdjZlFOZ01aSDdwWkFiSVMybEhuQ21COENqWnJPajg3cUhtWlRpYjA0WERWT2IycUluZHdRSTZvWmU5dHk0Ymx2YTEtQ29RQ1lrc1JJTQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T22:19:02+00:00"
-    }
-  ],
-  "col3": [
-    {
-      "text": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T02:43:39+00:00"
-    },
-    {
-      "text": "Democrats plan swift action to force Trump to end conflicts in Iran, Cuba - Politico",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1NvMmdyQ3JDRVJnbGJzT3p1RVl0WlJzRllyOU54X3ItQklCNnNzMGFzTGNKbFc5WjFFYVNSaEg4R3ZSQkVvLU96SjlWWkhURjFOMDBhdHlwYVZGOThlSWZRMlQtcm1qSHlnaUpCejRmYkVlMGF1Wktxb2ltMk9SOFFCSTgyMjg?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T02:08:00+00:00"
-    },
-    {
-      "text": "Truck explosion in New York City injures 8; mayor says blast appears accidental - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41S0lYUXhXcmJoMXFlZDFveWFtcVVOWVE3WmJmY2Y1UGV2MmpISy1jdjBoQ2k1OHFXYWZ4NjZfLWZ1RkhqTmRDbDVsbk5Eb1U0aE1oY0VzY1o1eFlod3NpdGY3azhTRTBLdmV4a1ZlZUVzSl9Wam8yUmZZdnM?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
-      "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-02T00:33:01+00:00"
+      "time": "2027-01-02T03:37:19+00:00"
     },
     {
       "text": "Trump’s War With Iran Has Weakened America",
@@ -190,22 +125,87 @@
       "time": "2027-01-01T23:57:55+00:00"
     },
     {
-      "text": "Lions' Jack Campbell gives positive update on health in wake of neck injury - ESPN",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T22:52:00+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T21:28:27+00:00"
     },
     {
-      "text": "49ers call Christian McCaffrey week-to-week, aren’t considering injured reserve - NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2pJOHBUMDlXVXg5VmIzTzk3eVZscW8za1hNYzZzYnJPclhjUVBNeXphb19YVEUta19Oa2t6N0hmWWVfZjVlVHJ3bjRBd1VvSGhlSXFmYkItNVBJaEQxdFZUbEpMNm5LY0JCWUFpTHBvc3MzdURGUTdZSTlUTTNCd2dBbU9RU25uZTJuZjl6LU5ia0VzblAyTmpNSC10OWJhMFd3MlhyMUJPMEd6YTd5bjdTenFtRWFScjZjQWFkMXppXzc4dUg5enRia1dqdWF0N1gyODZn?oc=5",
-      "source": "Google News",
-      "lean": "unrated",
+      "text": "Read: White House declassifies intelligence documents on Iran",
+      "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+      "source": "The Hill",
+      "lean": "center",
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2027-01-02T03:55:15+00:00"
+    },
+    {
+      "text": "US military drops 'Mother of All Bombs' for first time against Iran",
+      "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
+      "source": "The Hill",
+      "lean": "center",
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2027-01-02T03:20:02+00:00"
+    }
+  ],
+  "col3": [
+    {
+      "text": "The Los Angeles Flood Control System Confronts a Deluge",
+      "url": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+      "source": "NYT",
+      "lean": "left",
       "topic": "top",
-      "sourceNote": "Aggregated Google News top headlines feed.",
-      "time": "2027-01-01T22:11:49+00:00"
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-02T03:45:05+00:00"
+    },
+    {
+      "text": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+      "url": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-02T02:56:43+00:00"
+    },
+    {
+      "text": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "url": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T22:47:56+00:00"
+    },
+    {
+      "text": "Chinese E.V.s Are Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?",
+      "url": "https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html",
+      "source": "NYT",
+      "lean": "left",
+      "topic": "top",
+      "sourceNote": "New York Times homepage feed, long-running and stable.",
+      "time": "2027-01-01T20:49:56+00:00"
+    },
+    {
+      "text": "Fetterman backs Trump’s Iran strikes: ‘We are the force of good’",
+      "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/",
+      "source": "The Hill",
+      "lean": "center",
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2027-01-02T03:51:54+00:00"
+    },
+    {
+      "text": "Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes",
+      "url": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/",
+      "source": "The Hill",
+      "lean": "center",
+      "topic": "politics",
+      "sourceNote": "Congressional/policy coverage.",
+      "time": "2027-01-02T03:13:13+00:00"
     }
   ]
 }
